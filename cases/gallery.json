@@ -73,12 +73,14 @@
   {
    "type": "blackout",
    "src": "cases/blackout/001.jpg",
-   "alt": "루미브릭 암막커튼 시공사례 1"
+   "alt": "루미브릭 암막커튼 시공사례 1",
+   "pleat": "plain"
   },
   {
    "type": "blackout",
    "src": "cases/blackout/002.jpg",
-   "alt": "루미브릭 암막커튼 시공사례 2"
+   "alt": "루미브릭 암막커튼 시공사례 2",
+   "pleat": "plain"
   },
   {
    "type": "blackout",
@@ -88,7 +90,8 @@
   {
    "type": "blackout",
    "src": "cases/blackout/004.jpg",
-   "alt": "루미브릭 암막커튼 시공사례 4"
+   "alt": "루미브릭 암막커튼 시공사례 4",
+   "pleat": "plain"
   },
   {
    "type": "blackout",
@@ -108,7 +111,8 @@
   {
    "type": "blackout",
    "src": "cases/blackout/008.jpg",
-   "alt": "루미브릭 암막커튼 시공사례 8"
+   "alt": "루미브릭 암막커튼 시공사례 8",
+   "pleat": "plain"
   },
   {
    "type": "blackout",
@@ -118,7 +122,8 @@
   {
    "type": "blackout",
    "src": "cases/blackout/010.jpg",
-   "alt": "루미브릭 암막커튼 시공사례 10"
+   "alt": "루미브릭 암막커튼 시공사례 10",
+   "pleat": "butterfly"
   },
   {
    "type": "blackout",
@@ -128,7 +133,8 @@
   {
    "type": "blackout",
    "src": "cases/blackout/012.jpg",
-   "alt": "루미브릭 암막커튼 시공사례 12"
+   "alt": "루미브릭 암막커튼 시공사례 12",
+   "pleat": "plain"
   },
   {
    "type": "blackout",
@@ -153,7 +159,8 @@
   {
    "type": "blackout",
    "src": "cases/blackout/017.jpg",
-   "alt": "루미브릭 암막커튼 시공사례 17"
+   "alt": "루미브릭 암막커튼 시공사례 17",
+   "pleat": "plain"
   },
   {
    "type": "blackout",
@@ -178,17 +185,20 @@
   {
    "type": "blackout",
    "src": "cases/blackout/022.jpg",
-   "alt": "루미브릭 암막커튼 시공사례 22"
+   "alt": "루미브릭 암막커튼 시공사례 22",
+   "pleat": "plain"
   },
   {
    "type": "blackout",
    "src": "cases/blackout/023.jpg",
-   "alt": "루미브릭 암막커튼 시공사례 23"
+   "alt": "루미브릭 암막커튼 시공사례 23",
+   "pleat": "butterfly"
   },
   {
    "type": "blackout",
    "src": "cases/blackout/024.jpg",
-   "alt": "루미브릭 암막커튼 시공사례 24"
+   "alt": "루미브릭 암막커튼 시공사례 24",
+   "pleat": "plain"
   },
   {
    "type": "blackout",
@@ -251,7 +261,8 @@
   {
    "type": "sheer",
    "src": "cases/sheer/003.jpg",
-   "alt": "루미브릭 쉬폰커튼 시공사례 3"
+   "alt": "루미브릭 쉬폰커튼 시공사례 3",
+   "pleat": "plain"
   },
   {
    "type": "sheer",
@@ -291,7 +302,8 @@
   {
    "type": "sheer",
    "src": "cases/sheer/011.jpg",
-   "alt": "루미브릭 쉬폰커튼 시공사례 11"
+   "alt": "루미브릭 쉬폰커튼 시공사례 11",
+   "pleat": "butterfly"
   },
   {
    "type": "sheer",
@@ -311,7 +323,8 @@
   {
    "type": "sheer",
    "src": "cases/sheer/015.jpg",
-   "alt": "루미브릭 쉬폰커튼 시공사례 15"
+   "alt": "루미브릭 쉬폰커튼 시공사례 15",
+   "pleat": "butterfly"
   },
   {
    "type": "sheer",
@@ -326,12 +339,14 @@
   {
    "type": "sheer",
    "src": "cases/sheer/018.jpg",
-   "alt": "루미브릭 쉬폰커튼 시공사례 18"
+   "alt": "루미브릭 쉬폰커튼 시공사례 18",
+   "pleat": "butterfly"
   },
   {
    "type": "sheer",
    "src": "cases/sheer/019.jpg",
-   "alt": "루미브릭 쉬폰커튼 시공사례 19"
+   "alt": "루미브릭 쉬폰커튼 시공사례 19",
+   "pleat": "butterfly"
   },
   {
    "type": "sheer",
@@ -614,7 +629,8 @@
   {
    "type": "double",
    "src": "cases/double/026.jpg",
-   "alt": "루미브릭 이중커튼 시공사례 26"
+   "alt": "루미브릭 이중커튼 시공사례 26",
+   "pleat": "butterfly"
   },
   {
    "type": "double",
@@ -629,7 +645,8 @@
   {
    "type": "double",
    "src": "cases/double/029.jpg",
-   "alt": "루미브릭 이중커튼 시공사례 29"
+   "alt": "루미브릭 이중커튼 시공사례 29",
+   "pleat": "plain"
   },
   {
    "type": "double",
@@ -1470,5 +1487,17 @@
    "page": "https://unsplash.com/photos/yo_VxFh0RsI"
   }
  ],
- "note": "ref:true 는 루미브릭 시공 사진이 아닌 무료 이미지(Unsplash·Pexels 라이선스, 상업적 사용 가능)"
+ "note": "ref:true 는 루미브릭 시공 사진이 아닌 무료 이미지(Unsplash·Pexels 라이선스, 상업적 사용 가능)",
+ "pleats": [
+  {
+   "slug": "plain",
+   "name": "일반주름",
+   "desc": "윗단부터 부드러운 물결로 이어지는 주름"
+  },
+  {
+   "slug": "butterfly",
+   "name": "나비주름",
+   "desc": "윗단을 매듭처럼 접어 잡은 단정한 주름"
+  }
+ ]
 }
