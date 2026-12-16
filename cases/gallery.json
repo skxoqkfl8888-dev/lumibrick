@@ -21,6 +21,18 @@
    "desc": "암막 겉지 + 쉬폰 속지를 함께 다는 구성"
   },
   {
+   "slug": "linen",
+   "name": "린넨커튼",
+   "group": "curtain",
+   "desc": "자연스러운 결이 살아 있는 린넨 원단"
+  },
+  {
+   "slug": "roman",
+   "name": "로만쉐이드",
+   "group": "curtain",
+   "desc": "원단을 접어 올리는 단정한 쉐이드"
+  },
+  {
    "slug": "combi",
    "name": "콤비블라인드",
    "group": "blind",
@@ -49,6 +61,12 @@
    "name": "허니콤블라인드",
    "group": "blind",
    "desc": "벌집 구조로 단열에 좋은 원단"
+  },
+  {
+   "slug": "vertical",
+   "name": "버티컬블라인드",
+   "group": "blind",
+   "desc": "세로 날개로 큰 창·사무실에 좋은 블라인드"
   }
  ],
  "photos": [
@@ -171,6 +189,54 @@
    "type": "blackout",
    "src": "cases/blackout/024.jpg",
    "alt": "루미브릭 암막커튼 시공사례 24"
+  },
+  {
+   "type": "blackout",
+   "src": "cases/blackout/ref_01.jpg",
+   "alt": "암막커튼 참고 이미지 1",
+   "ref": true,
+   "credit": "artbovich / Pexels",
+   "page": "https://www.pexels.com/photo/7587777/"
+  },
+  {
+   "type": "blackout",
+   "src": "cases/blackout/ref_02.jpg",
+   "alt": "암막커튼 참고 이미지 2",
+   "ref": true,
+   "credit": "artbovich / Pexels",
+   "page": "https://www.pexels.com/photo/6444972/"
+  },
+  {
+   "type": "blackout",
+   "src": "cases/blackout/ref_03.jpg",
+   "alt": "암막커튼 참고 이미지 3",
+   "ref": true,
+   "credit": "artbovich / Pexels",
+   "page": "https://www.pexels.com/photo/7587775/"
+  },
+  {
+   "type": "blackout",
+   "src": "cases/blackout/ref_04.jpg",
+   "alt": "암막커튼 참고 이미지 4",
+   "ref": true,
+   "credit": "artbovich / Pexels",
+   "page": "https://www.pexels.com/photo/11701153/"
+  },
+  {
+   "type": "blackout",
+   "src": "cases/blackout/ref_05.jpg",
+   "alt": "암막커튼 참고 이미지 5",
+   "ref": true,
+   "credit": "1434506 / Pexels",
+   "page": "https://www.pexels.com/photo/11502132/"
+  },
+  {
+   "type": "blackout",
+   "src": "cases/blackout/ref_06.jpg",
+   "alt": "암막커튼 참고 이미지 6",
+   "ref": true,
+   "credit": "Deconovo / Unsplash",
+   "page": "https://unsplash.com/photos/uKBSq6O1BMw"
   },
   {
    "type": "sheer",
@@ -331,6 +397,94 @@
    "type": "sheer",
    "src": "cases/sheer/032.jpg",
    "alt": "루미브릭 쉬폰커튼 시공사례 32"
+  },
+  {
+   "type": "sheer",
+   "src": "cases/sheer/ref_01.jpg",
+   "alt": "쉬폰커튼 참고 이미지 1",
+   "ref": true,
+   "credit": "beyza-kilicdere / Pexels",
+   "page": "https://www.pexels.com/photo/29012619/"
+  },
+  {
+   "type": "sheer",
+   "src": "cases/sheer/ref_02.jpg",
+   "alt": "쉬폰커튼 참고 이미지 2",
+   "ref": true,
+   "credit": "maltieca / Pexels",
+   "page": "https://www.pexels.com/photo/37559223/"
+  },
+  {
+   "type": "sheer",
+   "src": "cases/sheer/ref_03.jpg",
+   "alt": "쉬폰커튼 참고 이미지 3",
+   "ref": true,
+   "credit": "pixabay / Pexels",
+   "page": "https://www.pexels.com/photo/462197/"
+  },
+  {
+   "type": "sheer",
+   "src": "cases/sheer/ref_04.jpg",
+   "alt": "쉬폰커튼 참고 이미지 4",
+   "ref": true,
+   "credit": "artbovich / Pexels",
+   "page": "https://www.pexels.com/photo/7587375/"
+  },
+  {
+   "type": "sheer",
+   "src": "cases/sheer/ref_05.jpg",
+   "alt": "쉬폰커튼 참고 이미지 5",
+   "ref": true,
+   "credit": "aljona-ovtsinnikova / Pexels",
+   "page": "https://www.pexels.com/photo/16681604/"
+  },
+  {
+   "type": "sheer",
+   "src": "cases/sheer/ref_06.jpg",
+   "alt": "쉬폰커튼 참고 이미지 6",
+   "ref": true,
+   "credit": "lyes-lagab / Pexels",
+   "page": "https://www.pexels.com/photo/28098308/"
+  },
+  {
+   "type": "sheer",
+   "src": "cases/sheer/ref_07.jpg",
+   "alt": "쉬폰커튼 참고 이미지 7",
+   "ref": true,
+   "credit": "rtb3_photography / Pexels",
+   "page": "https://www.pexels.com/photo/31903108/"
+  },
+  {
+   "type": "sheer",
+   "src": "cases/sheer/ref_08.jpg",
+   "alt": "쉬폰커튼 참고 이미지 8",
+   "ref": true,
+   "credit": "florida-plantation-shutters / Pexels",
+   "page": "https://www.pexels.com/photo/30546852/"
+  },
+  {
+   "type": "sheer",
+   "src": "cases/sheer/ref_09.jpg",
+   "alt": "쉬폰커튼 참고 이미지 9",
+   "ref": true,
+   "credit": "hson / Pexels",
+   "page": "https://www.pexels.com/photo/34574611/"
+  },
+  {
+   "type": "sheer",
+   "src": "cases/sheer/ref_10.jpg",
+   "alt": "쉬폰커튼 참고 이미지 10",
+   "ref": true,
+   "credit": "Jetts Thanatip / Unsplash",
+   "page": "https://unsplash.com/photos/jvv2e1NJc9s"
+  },
+  {
+   "type": "sheer",
+   "src": "cases/sheer/ref_11.jpg",
+   "alt": "쉬폰커튼 참고 이미지 11",
+   "ref": true,
+   "credit": "Aleksandra Dementeva / Unsplash",
+   "page": "https://unsplash.com/photos/A_Hev4jKa4c"
   },
   {
    "type": "double",
@@ -513,6 +667,214 @@
    "alt": "루미브릭 이중커튼 시공사례 36"
   },
   {
+   "type": "double",
+   "src": "cases/double/ref_01.jpg",
+   "alt": "이중커튼 참고 이미지 1",
+   "ref": true,
+   "credit": "artbovich / Pexels",
+   "page": "https://www.pexels.com/photo/6958136/"
+  },
+  {
+   "type": "double",
+   "src": "cases/double/ref_02.jpg",
+   "alt": "이중커튼 참고 이미지 2",
+   "ref": true,
+   "credit": "artbovich / Pexels",
+   "page": "https://www.pexels.com/photo/7005273/"
+  },
+  {
+   "type": "double",
+   "src": "cases/double/ref_03.jpg",
+   "alt": "이중커튼 참고 이미지 3",
+   "ref": true,
+   "credit": "thevisionaryvows / Pexels",
+   "page": "https://www.pexels.com/photo/37331166/"
+  },
+  {
+   "type": "double",
+   "src": "cases/double/ref_04.jpg",
+   "alt": "이중커튼 참고 이미지 4",
+   "ref": true,
+   "credit": "artbovich / Pexels",
+   "page": "https://www.pexels.com/photo/8082565/"
+  },
+  {
+   "type": "double",
+   "src": "cases/double/ref_05.jpg",
+   "alt": "이중커튼 참고 이미지 5",
+   "ref": true,
+   "credit": "artbovich / Pexels",
+   "page": "https://www.pexels.com/photo/7546773/"
+  },
+  {
+   "type": "double",
+   "src": "cases/double/ref_06.jpg",
+   "alt": "이중커튼 참고 이미지 6",
+   "ref": true,
+   "credit": "artbovich / Pexels",
+   "page": "https://www.pexels.com/photo/6207820/"
+  },
+  {
+   "type": "double",
+   "src": "cases/double/ref_07.jpg",
+   "alt": "이중커튼 참고 이미지 7",
+   "ref": true,
+   "credit": "artbovich / Pexels",
+   "page": "https://www.pexels.com/photo/7167062/"
+  },
+  {
+   "type": "double",
+   "src": "cases/double/ref_08.jpg",
+   "alt": "이중커튼 참고 이미지 8",
+   "ref": true,
+   "credit": "srattha-nualsate / Pexels",
+   "page": "https://www.pexels.com/photo/13005088/"
+  },
+  {
+   "type": "double",
+   "src": "cases/double/ref_09.jpg",
+   "alt": "이중커튼 참고 이미지 9",
+   "ref": true,
+   "credit": "artbovich / Pexels",
+   "page": "https://www.pexels.com/photo/7546217/"
+  },
+  {
+   "type": "double",
+   "src": "cases/double/ref_10.jpg",
+   "alt": "이중커튼 참고 이미지 10",
+   "ref": true,
+   "credit": "artbovich / Pexels",
+   "page": "https://www.pexels.com/photo/7214174/"
+  },
+  {
+   "type": "double",
+   "src": "cases/double/ref_11.jpg",
+   "alt": "이중커튼 참고 이미지 11",
+   "ref": true,
+   "credit": "hoang-nguy-n / Pexels",
+   "page": "https://www.pexels.com/photo/27543236/"
+  },
+  {
+   "type": "linen",
+   "src": "cases/linen/ref_01.jpg",
+   "alt": "린넨커튼 참고 이미지 1",
+   "ref": true,
+   "credit": "cottonbro / Pexels",
+   "page": "https://www.pexels.com/photo/7114134/"
+  },
+  {
+   "type": "linen",
+   "src": "cases/linen/ref_02.jpg",
+   "alt": "린넨커튼 참고 이미지 2",
+   "ref": true,
+   "credit": "lisettkruusimae / Pexels",
+   "page": "https://www.pexels.com/photo/15679399/"
+  },
+  {
+   "type": "linen",
+   "src": "cases/linen/ref_03.jpg",
+   "alt": "린넨커튼 참고 이미지 3",
+   "ref": true,
+   "credit": "natalia-walusiak / Pexels",
+   "page": "https://www.pexels.com/photo/14043671/"
+  },
+  {
+   "type": "linen",
+   "src": "cases/linen/ref_04.jpg",
+   "alt": "린넨커튼 참고 이미지 4",
+   "ref": true,
+   "credit": "Katsia Jazwinska / Unsplash",
+   "page": "https://unsplash.com/photos/cTA8m7VwejE"
+  },
+  {
+   "type": "linen",
+   "src": "cases/linen/ref_05.jpg",
+   "alt": "린넨커튼 참고 이미지 5",
+   "ref": true,
+   "credit": "EZcurtain Life / Unsplash",
+   "page": "https://unsplash.com/photos/srzKmNLovaQ"
+  },
+  {
+   "type": "linen",
+   "src": "cases/linen/ref_06.jpg",
+   "alt": "린넨커튼 참고 이미지 6",
+   "ref": true,
+   "credit": "EZcurtain Life / Unsplash",
+   "page": "https://unsplash.com/photos/YnRGEv9Ki2I"
+  },
+  {
+   "type": "roman",
+   "src": "cases/roman/ref_01.jpg",
+   "alt": "로만쉐이드 참고 이미지 1",
+   "ref": true,
+   "credit": "artbovich / Pexels",
+   "page": "https://www.pexels.com/photo/7745990/"
+  },
+  {
+   "type": "roman",
+   "src": "cases/roman/ref_02.jpg",
+   "alt": "로만쉐이드 참고 이미지 2",
+   "ref": true,
+   "credit": "artbovich / Pexels",
+   "page": "https://www.pexels.com/photo/8092165/"
+  },
+  {
+   "type": "roman",
+   "src": "cases/roman/ref_03.jpg",
+   "alt": "로만쉐이드 참고 이미지 3",
+   "ref": true,
+   "credit": "artbovich / Pexels",
+   "page": "https://www.pexels.com/photo/6489099/"
+  },
+  {
+   "type": "roman",
+   "src": "cases/roman/ref_04.jpg",
+   "alt": "로만쉐이드 참고 이미지 4",
+   "ref": true,
+   "credit": "artbovich / Pexels",
+   "page": "https://www.pexels.com/photo/8089173/"
+  },
+  {
+   "type": "roman",
+   "src": "cases/roman/ref_05.jpg",
+   "alt": "로만쉐이드 참고 이미지 5",
+   "ref": true,
+   "credit": "artbovich / Pexels",
+   "page": "https://www.pexels.com/photo/6487950/"
+  },
+  {
+   "type": "roman",
+   "src": "cases/roman/ref_06.jpg",
+   "alt": "로만쉐이드 참고 이미지 6",
+   "ref": true,
+   "credit": "artbovich / Pexels",
+   "page": "https://www.pexels.com/photo/7746471/"
+  },
+  {
+   "type": "roman",
+   "src": "cases/roman/ref_07.jpg",
+   "alt": "로만쉐이드 참고 이미지 7",
+   "ref": true,
+   "credit": "artbovich / Pexels",
+   "page": "https://www.pexels.com/photo/8092198/"
+  },
+  {
+   "type": "roman",
+   "src": "cases/roman/ref_08.jpg",
+   "alt": "로만쉐이드 참고 이미지 8",
+   "ref": true,
+   "credit": "artbovich / Pexels",
+   "page": "https://www.pexels.com/photo/6444253/"
+  },
+  {
+   "type": "roman",
+   "src": "cases/roman/ref_09.jpg",
+   "alt": "로만쉐이드 참고 이미지 9",
+   "ref": true,
+   "credit": "Franco Debartolo / Unsplash",
+   "page": "https://unsplash.com/photos/xbgq_lL7lzI"
+  },
+  {
    "type": "combi",
    "src": "cases/combi/001.jpg",
    "alt": "루미브릭 콤비블라인드 시공사례 1"
@@ -673,6 +1035,94 @@
    "alt": "루미브릭 콤비블라인드 시공사례 32"
   },
   {
+   "type": "combi",
+   "src": "cases/combi/ref_01.jpg",
+   "alt": "콤비블라인드 참고 이미지 1",
+   "ref": true,
+   "credit": "ewei2805 / Pexels",
+   "page": "https://www.pexels.com/photo/9270061/"
+  },
+  {
+   "type": "combi",
+   "src": "cases/combi/ref_02.jpg",
+   "alt": "콤비블라인드 참고 이미지 2",
+   "ref": true,
+   "credit": "ewei2805 / Pexels",
+   "page": "https://www.pexels.com/photo/9297063/"
+  },
+  {
+   "type": "combi",
+   "src": "cases/combi/ref_03.jpg",
+   "alt": "콤비블라인드 참고 이미지 3",
+   "ref": true,
+   "credit": "thoinamcao / Pexels",
+   "page": "https://www.pexels.com/photo/19345430/"
+  },
+  {
+   "type": "combi",
+   "src": "cases/combi/ref_04.jpg",
+   "alt": "콤비블라인드 참고 이미지 4",
+   "ref": true,
+   "credit": "doan-thanh-binh / Pexels",
+   "page": "https://www.pexels.com/photo/36887755/"
+  },
+  {
+   "type": "combi",
+   "src": "cases/combi/ref_05.jpg",
+   "alt": "콤비블라인드 참고 이미지 5",
+   "ref": true,
+   "credit": "artbovich / Pexels",
+   "page": "https://www.pexels.com/photo/6956111/"
+  },
+  {
+   "type": "combi",
+   "src": "cases/combi/ref_06.jpg",
+   "alt": "콤비블라인드 참고 이미지 6",
+   "ref": true,
+   "credit": "hson / Pexels",
+   "page": "https://www.pexels.com/photo/34558064/"
+  },
+  {
+   "type": "combi",
+   "src": "cases/combi/ref_07.jpg",
+   "alt": "콤비블라인드 참고 이미지 7",
+   "ref": true,
+   "credit": "irfansimsar / Pexels",
+   "page": "https://www.pexels.com/photo/34798361/"
+  },
+  {
+   "type": "combi",
+   "src": "cases/combi/ref_08.jpg",
+   "alt": "콤비블라인드 참고 이미지 8",
+   "ref": true,
+   "credit": "aria-batula / Pexels",
+   "page": "https://www.pexels.com/photo/34670643/"
+  },
+  {
+   "type": "combi",
+   "src": "cases/combi/ref_09.jpg",
+   "alt": "콤비블라인드 참고 이미지 9",
+   "ref": true,
+   "credit": "hujason / Pexels",
+   "page": "https://www.pexels.com/photo/31648617/"
+  },
+  {
+   "type": "combi",
+   "src": "cases/combi/ref_10.jpg",
+   "alt": "콤비블라인드 참고 이미지 10",
+   "ref": true,
+   "credit": "1631843267 / Pexels",
+   "page": "https://www.pexels.com/photo/37609127/"
+  },
+  {
+   "type": "combi",
+   "src": "cases/combi/ref_11.jpg",
+   "alt": "콤비블라인드 참고 이미지 11",
+   "ref": true,
+   "credit": "driscay / Pexels",
+   "page": "https://www.pexels.com/photo/12549540/"
+  },
+  {
    "type": "roller",
    "src": "cases/roller/001.jpg",
    "alt": "루미브릭 롤스크린 시공사례 1"
@@ -738,6 +1188,62 @@
    "alt": "루미브릭 롤스크린 시공사례 13"
   },
   {
+   "type": "roller",
+   "src": "cases/roller/ref_01.jpg",
+   "alt": "롤스크린 참고 이미지 1",
+   "ref": true,
+   "credit": "Hongjin Wang / Unsplash",
+   "page": "https://unsplash.com/photos/SQdBSZ2YIbo"
+  },
+  {
+   "type": "roller",
+   "src": "cases/roller/ref_02.jpg",
+   "alt": "롤스크린 참고 이미지 2",
+   "ref": true,
+   "credit": "Monaz Hastam / Unsplash",
+   "page": "https://unsplash.com/photos/Idkyufswn1A"
+  },
+  {
+   "type": "roller",
+   "src": "cases/roller/ref_03.jpg",
+   "alt": "롤스크린 참고 이미지 3",
+   "ref": true,
+   "credit": "Monaz Hastam / Unsplash",
+   "page": "https://unsplash.com/photos/LBTRec62XR0"
+  },
+  {
+   "type": "roller",
+   "src": "cases/roller/ref_04.jpg",
+   "alt": "롤스크린 참고 이미지 4",
+   "ref": true,
+   "credit": "Yue WU / Unsplash",
+   "page": "https://unsplash.com/photos/glDC3t_ZQLs"
+  },
+  {
+   "type": "roller",
+   "src": "cases/roller/ref_05.jpg",
+   "alt": "롤스크린 참고 이미지 5",
+   "ref": true,
+   "credit": "Manu / Unsplash",
+   "page": "https://unsplash.com/photos/WN1GkkLOtko"
+  },
+  {
+   "type": "roller",
+   "src": "cases/roller/ref_06.jpg",
+   "alt": "롤스크린 참고 이미지 6",
+   "ref": true,
+   "credit": "richa-w-fryatt / Pexels",
+   "page": "https://www.pexels.com/photo/39714577/"
+  },
+  {
+   "type": "roller",
+   "src": "cases/roller/ref_07.jpg",
+   "alt": "롤스크린 참고 이미지 7",
+   "ref": true,
+   "credit": "geladelrosario / Pexels",
+   "page": "https://www.pexels.com/photo/6545120/"
+  },
+  {
    "type": "wood",
    "src": "cases/wood/001.jpg",
    "alt": "루미브릭 우드블라인드 시공사례 1"
@@ -751,6 +1257,46 @@
    "type": "wood",
    "src": "cases/wood/003.jpg",
    "alt": "루미브릭 우드블라인드 시공사례 3"
+  },
+  {
+   "type": "wood",
+   "src": "cases/wood/ref_01.jpg",
+   "alt": "우드블라인드 참고 이미지 1",
+   "ref": true,
+   "credit": "hson / Pexels",
+   "page": "https://www.pexels.com/photo/34538305/"
+  },
+  {
+   "type": "wood",
+   "src": "cases/wood/ref_02.jpg",
+   "alt": "우드블라인드 참고 이미지 2",
+   "ref": true,
+   "credit": "thanh-luu / Pexels",
+   "page": "https://www.pexels.com/photo/11149437/"
+  },
+  {
+   "type": "wood",
+   "src": "cases/wood/ref_03.jpg",
+   "alt": "우드블라인드 참고 이미지 3",
+   "ref": true,
+   "credit": "bender-fox / Pexels",
+   "page": "https://www.pexels.com/photo/18622213/"
+  },
+  {
+   "type": "wood",
+   "src": "cases/wood/ref_04.jpg",
+   "alt": "우드블라인드 참고 이미지 4",
+   "ref": true,
+   "credit": "framesbyeline / Pexels",
+   "page": "https://www.pexels.com/photo/30682989/"
+  },
+  {
+   "type": "wood",
+   "src": "cases/wood/ref_05.jpg",
+   "alt": "우드블라인드 참고 이미지 5",
+   "ref": true,
+   "credit": "Raisha Nastiti / Unsplash",
+   "page": "https://unsplash.com/photos/PTa8b3gw4D4"
   },
   {
    "type": "aluminum",
@@ -783,9 +1329,146 @@
    "alt": "루미브릭 알루미늄블라인드 시공사례 6"
   },
   {
+   "type": "aluminum",
+   "src": "cases/aluminum/ref_01.jpg",
+   "alt": "알루미늄블라인드 참고 이미지 1",
+   "ref": true,
+   "credit": "srattha-nualsate / Pexels",
+   "page": "https://www.pexels.com/photo/13005096/"
+  },
+  {
+   "type": "aluminum",
+   "src": "cases/aluminum/ref_02.jpg",
+   "alt": "알루미늄블라인드 참고 이미지 2",
+   "ref": true,
+   "credit": "ste-home-care-aga / Pexels",
+   "page": "https://www.pexels.com/photo/30251196/"
+  },
+  {
+   "type": "aluminum",
+   "src": "cases/aluminum/ref_03.jpg",
+   "alt": "알루미늄블라인드 참고 이미지 3",
+   "ref": true,
+   "credit": "artbovich / Pexels",
+   "page": "https://www.pexels.com/photo/6980665/"
+  },
+  {
+   "type": "aluminum",
+   "src": "cases/aluminum/ref_04.jpg",
+   "alt": "알루미늄블라인드 참고 이미지 4",
+   "ref": true,
+   "credit": "artbovich / Pexels",
+   "page": "https://www.pexels.com/photo/7722151/"
+  },
+  {
+   "type": "aluminum",
+   "src": "cases/aluminum/ref_05.jpg",
+   "alt": "알루미늄블라인드 참고 이미지 5",
+   "ref": true,
+   "credit": "alphaen / Pexels",
+   "page": "https://www.pexels.com/photo/28461033/"
+  },
+  {
+   "type": "aluminum",
+   "src": "cases/aluminum/ref_06.jpg",
+   "alt": "알루미늄블라인드 참고 이미지 6",
+   "ref": true,
+   "credit": "Mike Cox / Unsplash",
+   "page": "https://unsplash.com/photos/JXZ3bA_qLM4"
+  },
+  {
+   "type": "aluminum",
+   "src": "cases/aluminum/ref_07.jpg",
+   "alt": "알루미늄블라인드 참고 이미지 7",
+   "ref": true,
+   "credit": "João Emanuel / Unsplash",
+   "page": "https://unsplash.com/photos/h2QZxsSlx0I"
+  },
+  {
+   "type": "aluminum",
+   "src": "cases/aluminum/ref_08.jpg",
+   "alt": "알루미늄블라인드 참고 이미지 8",
+   "ref": true,
+   "credit": "Darren Richardson / Unsplash",
+   "page": "https://unsplash.com/photos/-E7D6OhcAVY"
+  },
+  {
    "type": "honeycomb",
    "src": "cases/honeycomb/001.jpg",
    "alt": "루미브릭 허니콤블라인드 시공사례 1"
+  },
+  {
+   "type": "honeycomb",
+   "src": "cases/honeycomb/ref_01.jpg",
+   "alt": "허니콤블라인드 참고 이미지 1",
+   "ref": true,
+   "credit": "richa-w-fryatt / Pexels",
+   "page": "https://www.pexels.com/photo/39714578/"
+  },
+  {
+   "type": "honeycomb",
+   "src": "cases/honeycomb/ref_02.jpg",
+   "alt": "허니콤블라인드 참고 이미지 2",
+   "ref": true,
+   "credit": "curtis-adams / Pexels",
+   "page": "https://www.pexels.com/photo/8583813/"
+  },
+  {
+   "type": "honeycomb",
+   "src": "cases/honeycomb/ref_03.jpg",
+   "alt": "허니콤블라인드 참고 이미지 3",
+   "ref": true,
+   "credit": "Ginta Wang / Unsplash",
+   "page": "https://unsplash.com/photos/MTBrMg7Oj_Q"
+  },
+  {
+   "type": "honeycomb",
+   "src": "cases/honeycomb/ref_04.jpg",
+   "alt": "허니콤블라인드 참고 이미지 4",
+   "ref": true,
+   "credit": "centrar / Pexels",
+   "page": "https://www.pexels.com/photo/10288273/"
+  },
+  {
+   "type": "vertical",
+   "src": "cases/vertical/ref_01.jpg",
+   "alt": "버티컬블라인드 참고 이미지 1",
+   "ref": true,
+   "credit": "ste-home-care-aga / Pexels",
+   "page": "https://www.pexels.com/photo/35815064/"
+  },
+  {
+   "type": "vertical",
+   "src": "cases/vertical/ref_02.jpg",
+   "alt": "버티컬블라인드 참고 이미지 2",
+   "ref": true,
+   "credit": "fotios-photos / Pexels",
+   "page": "https://www.pexels.com/photo/13972523/"
+  },
+  {
+   "type": "vertical",
+   "src": "cases/vertical/ref_03.jpg",
+   "alt": "버티컬블라인드 참고 이미지 3",
+   "ref": true,
+   "credit": "aman-malik / Pexels",
+   "page": "https://www.pexels.com/photo/15669913/"
+  },
+  {
+   "type": "vertical",
+   "src": "cases/vertical/ref_04.jpg",
+   "alt": "버티컬블라인드 참고 이미지 4",
+   "ref": true,
+   "credit": "adrien-olichon / Pexels",
+   "page": "https://www.pexels.com/photo/4534512/"
+  },
+  {
+   "type": "vertical",
+   "src": "cases/vertical/ref_05.jpg",
+   "alt": "버티컬블라인드 참고 이미지 5",
+   "ref": true,
+   "credit": "Aurora Fox / Unsplash",
+   "page": "https://unsplash.com/photos/yo_VxFh0RsI"
   }
- ]
+ ],
+ "note": "ref:true 는 루미브릭 시공 사진이 아닌 무료 이미지(Unsplash·Pexels 라이선스, 상업적 사용 가능)"
 }

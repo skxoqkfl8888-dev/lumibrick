@@ -318,6 +318,8 @@
     .product-case { display:inline-block; margin-left:6px; font-size:12px; color:var(--gray); text-decoration:underline; text-underline-offset:3px; }
     .product-card[data-case]:hover .product-case { color:var(--black); }
     .gallery-tabs { flex-wrap:wrap; }
+    .gallery-item { position:relative; }
+    .ref-badge { position:absolute; top:8px; left:8px; z-index:2; background:rgba(0,0,0,.55); color:#fff; font-size:11px; padding:3px 8px; border-radius:999px; pointer-events:none; }
     .gallery-sub { display:flex; flex-wrap:wrap; gap:8px; margin-top:4px; }
     .gallery-sub[hidden] { display:none; }
     .sub-btn { border:1px solid #d9d4cc; background:#fff; color:var(--gray); padding:8px 16px; border-radius:999px; font-size:14px; cursor:pointer; font-family:'Noto Sans KR',sans-serif; }
@@ -1141,7 +1143,8 @@
       GAL.data.photos.forEach((p) => {
         const t = GAL.data.types.find((x) => x.slug === p.type) || { name: '', group: '' };
         const d = document.createElement('div'); d.className = 'gallery-item'; d.dataset.gcat = p.type; d.dataset.group = t.group;
-        d.innerHTML = `<img src="${p.src}" alt="${p.alt}" loading="lazy"><div class="gallery-overlay"><span class="gallery-overlay-text">${t.name}</span></div>`;
+        if (p.ref) d.dataset.credit = p.credit || '';
+        d.innerHTML = `<img src="${p.src}" alt="${p.alt}" loading="lazy">${p.ref ? '<span class="ref-badge">참고 이미지</span>' : ''}<div class="gallery-overlay"><span class="gallery-overlay-text">${t.name}</span></div>`;
         grid.insertBefore(d, wrap);
       });
       grid.querySelectorAll('.gallery-item[data-gcat="ai"]').forEach((el) => el.dataset.group = 'ai');
@@ -1198,7 +1201,7 @@
   function openLightbox(it){
     const list = [...document.querySelectorAll('#galleryGrid .gallery-item')].filter(galMatch);
     let k = list.indexOf(it); const lb = document.getElementById('lightbox'), img = lb.querySelector('img'), cap = lb.querySelector('.lb-cap');
-    const show = () => { const im = list[k].querySelector('img'); img.src = im.src; cap.textContent = `${im.alt}  (${k + 1}/${list.length})`; };
+    const show = () => { const im = list[k].querySelector('img'); img.src = im.src; cap.textContent = `${im.alt}  (${k + 1}/${list.length})` + (list[k].dataset.credit ? `  ·  사진: ${list[k].dataset.credit}` : ''); };
     lb.onclick = (e) => { if (e.target.closest('.lb-prev')) { k = (k - 1 + list.length) % list.length; show(); } else if (e.target.closest('.lb-next')) { k = (k + 1) % list.length; show(); } else if (e.target === lb || e.target.closest('.lb-close')) lb.classList.remove('open'); };
     document.onkeydown = (e) => { if (!lb.classList.contains('open')) return; if (e.key === 'Escape') lb.classList.remove('open'); if (e.key === 'ArrowLeft') { k = (k - 1 + list.length) % list.length; show(); } if (e.key === 'ArrowRight') { k = (k + 1) % list.length; show(); } };
     show(); lb.classList.add('open');
