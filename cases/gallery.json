@@ -1,0 +1,791 @@
+{
+ "updated": "2026-12-16",
+ "base": "https://lumibrick.kro.kr/",
+ "types": [
+  {
+   "slug": "blackout",
+   "name": "암막커튼",
+   "group": "curtain",
+   "desc": "빛을 막아 숙면을 돕는 두꺼운 원단"
+  },
+  {
+   "slug": "sheer",
+   "name": "쉬폰커튼",
+   "group": "curtain",
+   "desc": "은은하게 빛이 들어오는 얇은 속지(나비주름)"
+  },
+  {
+   "slug": "double",
+   "name": "이중커튼",
+   "group": "curtain",
+   "desc": "암막 겉지 + 쉬폰 속지를 함께 다는 구성"
+  },
+  {
+   "slug": "combi",
+   "name": "콤비블라인드",
+   "group": "blind",
+   "desc": "두 겹 줄무늬로 채광을 조절"
+  },
+  {
+   "slug": "roller",
+   "name": "롤스크린",
+   "group": "blind",
+   "desc": "깔끔하게 말아 올리는 한 장 원단"
+  },
+  {
+   "slug": "wood",
+   "name": "우드블라인드",
+   "group": "blind",
+   "desc": "나무 슬랫의 따뜻한 분위기"
+  },
+  {
+   "slug": "aluminum",
+   "name": "알루미늄블라인드",
+   "group": "blind",
+   "desc": "가볍고 습기에 강한 슬랫"
+  },
+  {
+   "slug": "honeycomb",
+   "name": "허니콤블라인드",
+   "group": "blind",
+   "desc": "벌집 구조로 단열에 좋은 원단"
+  }
+ ],
+ "photos": [
+  {
+   "type": "blackout",
+   "src": "cases/blackout/001.jpg",
+   "alt": "루미브릭 암막커튼 시공사례 1"
+  },
+  {
+   "type": "blackout",
+   "src": "cases/blackout/002.jpg",
+   "alt": "루미브릭 암막커튼 시공사례 2"
+  },
+  {
+   "type": "blackout",
+   "src": "cases/blackout/003.jpg",
+   "alt": "루미브릭 암막커튼 시공사례 3"
+  },
+  {
+   "type": "blackout",
+   "src": "cases/blackout/004.jpg",
+   "alt": "루미브릭 암막커튼 시공사례 4"
+  },
+  {
+   "type": "blackout",
+   "src": "cases/blackout/005.jpg",
+   "alt": "루미브릭 암막커튼 시공사례 5"
+  },
+  {
+   "type": "blackout",
+   "src": "cases/blackout/006.jpg",
+   "alt": "루미브릭 암막커튼 시공사례 6"
+  },
+  {
+   "type": "blackout",
+   "src": "cases/blackout/007.jpg",
+   "alt": "루미브릭 암막커튼 시공사례 7"
+  },
+  {
+   "type": "blackout",
+   "src": "cases/blackout/008.jpg",
+   "alt": "루미브릭 암막커튼 시공사례 8"
+  },
+  {
+   "type": "blackout",
+   "src": "cases/blackout/009.jpg",
+   "alt": "루미브릭 암막커튼 시공사례 9"
+  },
+  {
+   "type": "blackout",
+   "src": "cases/blackout/010.jpg",
+   "alt": "루미브릭 암막커튼 시공사례 10"
+  },
+  {
+   "type": "blackout",
+   "src": "cases/blackout/011.jpg",
+   "alt": "루미브릭 암막커튼 시공사례 11"
+  },
+  {
+   "type": "blackout",
+   "src": "cases/blackout/012.jpg",
+   "alt": "루미브릭 암막커튼 시공사례 12"
+  },
+  {
+   "type": "blackout",
+   "src": "cases/blackout/013.jpg",
+   "alt": "루미브릭 암막커튼 시공사례 13"
+  },
+  {
+   "type": "blackout",
+   "src": "cases/blackout/014.jpg",
+   "alt": "루미브릭 암막커튼 시공사례 14"
+  },
+  {
+   "type": "blackout",
+   "src": "cases/blackout/015.jpg",
+   "alt": "루미브릭 암막커튼 시공사례 15"
+  },
+  {
+   "type": "blackout",
+   "src": "cases/blackout/016.jpg",
+   "alt": "루미브릭 암막커튼 시공사례 16"
+  },
+  {
+   "type": "blackout",
+   "src": "cases/blackout/017.jpg",
+   "alt": "루미브릭 암막커튼 시공사례 17"
+  },
+  {
+   "type": "blackout",
+   "src": "cases/blackout/018.jpg",
+   "alt": "루미브릭 암막커튼 시공사례 18"
+  },
+  {
+   "type": "blackout",
+   "src": "cases/blackout/019.jpg",
+   "alt": "루미브릭 암막커튼 시공사례 19"
+  },
+  {
+   "type": "blackout",
+   "src": "cases/blackout/020.jpg",
+   "alt": "루미브릭 암막커튼 시공사례 20"
+  },
+  {
+   "type": "blackout",
+   "src": "cases/blackout/021.jpg",
+   "alt": "루미브릭 암막커튼 시공사례 21"
+  },
+  {
+   "type": "blackout",
+   "src": "cases/blackout/022.jpg",
+   "alt": "루미브릭 암막커튼 시공사례 22"
+  },
+  {
+   "type": "blackout",
+   "src": "cases/blackout/023.jpg",
+   "alt": "루미브릭 암막커튼 시공사례 23"
+  },
+  {
+   "type": "blackout",
+   "src": "cases/blackout/024.jpg",
+   "alt": "루미브릭 암막커튼 시공사례 24"
+  },
+  {
+   "type": "sheer",
+   "src": "cases/sheer/001.jpg",
+   "alt": "루미브릭 쉬폰커튼 시공사례 1"
+  },
+  {
+   "type": "sheer",
+   "src": "cases/sheer/002.jpg",
+   "alt": "루미브릭 쉬폰커튼 시공사례 2"
+  },
+  {
+   "type": "sheer",
+   "src": "cases/sheer/003.jpg",
+   "alt": "루미브릭 쉬폰커튼 시공사례 3"
+  },
+  {
+   "type": "sheer",
+   "src": "cases/sheer/004.jpg",
+   "alt": "루미브릭 쉬폰커튼 시공사례 4"
+  },
+  {
+   "type": "sheer",
+   "src": "cases/sheer/005.jpg",
+   "alt": "루미브릭 쉬폰커튼 시공사례 5"
+  },
+  {
+   "type": "sheer",
+   "src": "cases/sheer/006.jpg",
+   "alt": "루미브릭 쉬폰커튼 시공사례 6"
+  },
+  {
+   "type": "sheer",
+   "src": "cases/sheer/007.jpg",
+   "alt": "루미브릭 쉬폰커튼 시공사례 7"
+  },
+  {
+   "type": "sheer",
+   "src": "cases/sheer/008.jpg",
+   "alt": "루미브릭 쉬폰커튼 시공사례 8"
+  },
+  {
+   "type": "sheer",
+   "src": "cases/sheer/009.jpg",
+   "alt": "루미브릭 쉬폰커튼 시공사례 9"
+  },
+  {
+   "type": "sheer",
+   "src": "cases/sheer/010.jpg",
+   "alt": "루미브릭 쉬폰커튼 시공사례 10"
+  },
+  {
+   "type": "sheer",
+   "src": "cases/sheer/011.jpg",
+   "alt": "루미브릭 쉬폰커튼 시공사례 11"
+  },
+  {
+   "type": "sheer",
+   "src": "cases/sheer/012.jpg",
+   "alt": "루미브릭 쉬폰커튼 시공사례 12"
+  },
+  {
+   "type": "sheer",
+   "src": "cases/sheer/013.jpg",
+   "alt": "루미브릭 쉬폰커튼 시공사례 13"
+  },
+  {
+   "type": "sheer",
+   "src": "cases/sheer/014.jpg",
+   "alt": "루미브릭 쉬폰커튼 시공사례 14"
+  },
+  {
+   "type": "sheer",
+   "src": "cases/sheer/015.jpg",
+   "alt": "루미브릭 쉬폰커튼 시공사례 15"
+  },
+  {
+   "type": "sheer",
+   "src": "cases/sheer/016.jpg",
+   "alt": "루미브릭 쉬폰커튼 시공사례 16"
+  },
+  {
+   "type": "sheer",
+   "src": "cases/sheer/017.jpg",
+   "alt": "루미브릭 쉬폰커튼 시공사례 17"
+  },
+  {
+   "type": "sheer",
+   "src": "cases/sheer/018.jpg",
+   "alt": "루미브릭 쉬폰커튼 시공사례 18"
+  },
+  {
+   "type": "sheer",
+   "src": "cases/sheer/019.jpg",
+   "alt": "루미브릭 쉬폰커튼 시공사례 19"
+  },
+  {
+   "type": "sheer",
+   "src": "cases/sheer/020.jpg",
+   "alt": "루미브릭 쉬폰커튼 시공사례 20"
+  },
+  {
+   "type": "sheer",
+   "src": "cases/sheer/021.jpg",
+   "alt": "루미브릭 쉬폰커튼 시공사례 21"
+  },
+  {
+   "type": "sheer",
+   "src": "cases/sheer/022.jpg",
+   "alt": "루미브릭 쉬폰커튼 시공사례 22"
+  },
+  {
+   "type": "sheer",
+   "src": "cases/sheer/023.jpg",
+   "alt": "루미브릭 쉬폰커튼 시공사례 23"
+  },
+  {
+   "type": "sheer",
+   "src": "cases/sheer/024.jpg",
+   "alt": "루미브릭 쉬폰커튼 시공사례 24"
+  },
+  {
+   "type": "sheer",
+   "src": "cases/sheer/025.jpg",
+   "alt": "루미브릭 쉬폰커튼 시공사례 25"
+  },
+  {
+   "type": "sheer",
+   "src": "cases/sheer/026.jpg",
+   "alt": "루미브릭 쉬폰커튼 시공사례 26"
+  },
+  {
+   "type": "sheer",
+   "src": "cases/sheer/027.jpg",
+   "alt": "루미브릭 쉬폰커튼 시공사례 27"
+  },
+  {
+   "type": "sheer",
+   "src": "cases/sheer/028.jpg",
+   "alt": "루미브릭 쉬폰커튼 시공사례 28"
+  },
+  {
+   "type": "sheer",
+   "src": "cases/sheer/029.jpg",
+   "alt": "루미브릭 쉬폰커튼 시공사례 29"
+  },
+  {
+   "type": "sheer",
+   "src": "cases/sheer/030.jpg",
+   "alt": "루미브릭 쉬폰커튼 시공사례 30"
+  },
+  {
+   "type": "sheer",
+   "src": "cases/sheer/031.jpg",
+   "alt": "루미브릭 쉬폰커튼 시공사례 31"
+  },
+  {
+   "type": "sheer",
+   "src": "cases/sheer/032.jpg",
+   "alt": "루미브릭 쉬폰커튼 시공사례 32"
+  },
+  {
+   "type": "double",
+   "src": "cases/double/001.jpg",
+   "alt": "루미브릭 이중커튼 시공사례 1"
+  },
+  {
+   "type": "double",
+   "src": "cases/double/002.jpg",
+   "alt": "루미브릭 이중커튼 시공사례 2"
+  },
+  {
+   "type": "double",
+   "src": "cases/double/003.jpg",
+   "alt": "루미브릭 이중커튼 시공사례 3"
+  },
+  {
+   "type": "double",
+   "src": "cases/double/004.jpg",
+   "alt": "루미브릭 이중커튼 시공사례 4"
+  },
+  {
+   "type": "double",
+   "src": "cases/double/005.jpg",
+   "alt": "루미브릭 이중커튼 시공사례 5"
+  },
+  {
+   "type": "double",
+   "src": "cases/double/006.jpg",
+   "alt": "루미브릭 이중커튼 시공사례 6"
+  },
+  {
+   "type": "double",
+   "src": "cases/double/007.jpg",
+   "alt": "루미브릭 이중커튼 시공사례 7"
+  },
+  {
+   "type": "double",
+   "src": "cases/double/008.jpg",
+   "alt": "루미브릭 이중커튼 시공사례 8"
+  },
+  {
+   "type": "double",
+   "src": "cases/double/009.jpg",
+   "alt": "루미브릭 이중커튼 시공사례 9"
+  },
+  {
+   "type": "double",
+   "src": "cases/double/010.jpg",
+   "alt": "루미브릭 이중커튼 시공사례 10"
+  },
+  {
+   "type": "double",
+   "src": "cases/double/011.jpg",
+   "alt": "루미브릭 이중커튼 시공사례 11"
+  },
+  {
+   "type": "double",
+   "src": "cases/double/012.jpg",
+   "alt": "루미브릭 이중커튼 시공사례 12"
+  },
+  {
+   "type": "double",
+   "src": "cases/double/013.jpg",
+   "alt": "루미브릭 이중커튼 시공사례 13"
+  },
+  {
+   "type": "double",
+   "src": "cases/double/014.jpg",
+   "alt": "루미브릭 이중커튼 시공사례 14"
+  },
+  {
+   "type": "double",
+   "src": "cases/double/015.jpg",
+   "alt": "루미브릭 이중커튼 시공사례 15"
+  },
+  {
+   "type": "double",
+   "src": "cases/double/016.jpg",
+   "alt": "루미브릭 이중커튼 시공사례 16"
+  },
+  {
+   "type": "double",
+   "src": "cases/double/017.jpg",
+   "alt": "루미브릭 이중커튼 시공사례 17"
+  },
+  {
+   "type": "double",
+   "src": "cases/double/018.jpg",
+   "alt": "루미브릭 이중커튼 시공사례 18"
+  },
+  {
+   "type": "double",
+   "src": "cases/double/019.jpg",
+   "alt": "루미브릭 이중커튼 시공사례 19"
+  },
+  {
+   "type": "double",
+   "src": "cases/double/020.jpg",
+   "alt": "루미브릭 이중커튼 시공사례 20"
+  },
+  {
+   "type": "double",
+   "src": "cases/double/021.jpg",
+   "alt": "루미브릭 이중커튼 시공사례 21"
+  },
+  {
+   "type": "double",
+   "src": "cases/double/022.jpg",
+   "alt": "루미브릭 이중커튼 시공사례 22"
+  },
+  {
+   "type": "double",
+   "src": "cases/double/023.jpg",
+   "alt": "루미브릭 이중커튼 시공사례 23"
+  },
+  {
+   "type": "double",
+   "src": "cases/double/024.jpg",
+   "alt": "루미브릭 이중커튼 시공사례 24"
+  },
+  {
+   "type": "double",
+   "src": "cases/double/025.jpg",
+   "alt": "루미브릭 이중커튼 시공사례 25"
+  },
+  {
+   "type": "double",
+   "src": "cases/double/026.jpg",
+   "alt": "루미브릭 이중커튼 시공사례 26"
+  },
+  {
+   "type": "double",
+   "src": "cases/double/027.jpg",
+   "alt": "루미브릭 이중커튼 시공사례 27"
+  },
+  {
+   "type": "double",
+   "src": "cases/double/028.jpg",
+   "alt": "루미브릭 이중커튼 시공사례 28"
+  },
+  {
+   "type": "double",
+   "src": "cases/double/029.jpg",
+   "alt": "루미브릭 이중커튼 시공사례 29"
+  },
+  {
+   "type": "double",
+   "src": "cases/double/030.jpg",
+   "alt": "루미브릭 이중커튼 시공사례 30"
+  },
+  {
+   "type": "double",
+   "src": "cases/double/031.jpg",
+   "alt": "루미브릭 이중커튼 시공사례 31"
+  },
+  {
+   "type": "double",
+   "src": "cases/double/032.jpg",
+   "alt": "루미브릭 이중커튼 시공사례 32"
+  },
+  {
+   "type": "double",
+   "src": "cases/double/033.jpg",
+   "alt": "루미브릭 이중커튼 시공사례 33"
+  },
+  {
+   "type": "double",
+   "src": "cases/double/034.jpg",
+   "alt": "루미브릭 이중커튼 시공사례 34"
+  },
+  {
+   "type": "double",
+   "src": "cases/double/035.jpg",
+   "alt": "루미브릭 이중커튼 시공사례 35"
+  },
+  {
+   "type": "double",
+   "src": "cases/double/036.jpg",
+   "alt": "루미브릭 이중커튼 시공사례 36"
+  },
+  {
+   "type": "combi",
+   "src": "cases/combi/001.jpg",
+   "alt": "루미브릭 콤비블라인드 시공사례 1"
+  },
+  {
+   "type": "combi",
+   "src": "cases/combi/002.jpg",
+   "alt": "루미브릭 콤비블라인드 시공사례 2"
+  },
+  {
+   "type": "combi",
+   "src": "cases/combi/003.jpg",
+   "alt": "루미브릭 콤비블라인드 시공사례 3"
+  },
+  {
+   "type": "combi",
+   "src": "cases/combi/004.jpg",
+   "alt": "루미브릭 콤비블라인드 시공사례 4"
+  },
+  {
+   "type": "combi",
+   "src": "cases/combi/005.jpg",
+   "alt": "루미브릭 콤비블라인드 시공사례 5"
+  },
+  {
+   "type": "combi",
+   "src": "cases/combi/006.jpg",
+   "alt": "루미브릭 콤비블라인드 시공사례 6"
+  },
+  {
+   "type": "combi",
+   "src": "cases/combi/007.jpg",
+   "alt": "루미브릭 콤비블라인드 시공사례 7"
+  },
+  {
+   "type": "combi",
+   "src": "cases/combi/008.jpg",
+   "alt": "루미브릭 콤비블라인드 시공사례 8"
+  },
+  {
+   "type": "combi",
+   "src": "cases/combi/009.jpg",
+   "alt": "루미브릭 콤비블라인드 시공사례 9"
+  },
+  {
+   "type": "combi",
+   "src": "cases/combi/010.jpg",
+   "alt": "루미브릭 콤비블라인드 시공사례 10"
+  },
+  {
+   "type": "combi",
+   "src": "cases/combi/011.jpg",
+   "alt": "루미브릭 콤비블라인드 시공사례 11"
+  },
+  {
+   "type": "combi",
+   "src": "cases/combi/012.jpg",
+   "alt": "루미브릭 콤비블라인드 시공사례 12"
+  },
+  {
+   "type": "combi",
+   "src": "cases/combi/013.jpg",
+   "alt": "루미브릭 콤비블라인드 시공사례 13"
+  },
+  {
+   "type": "combi",
+   "src": "cases/combi/014.jpg",
+   "alt": "루미브릭 콤비블라인드 시공사례 14"
+  },
+  {
+   "type": "combi",
+   "src": "cases/combi/015.jpg",
+   "alt": "루미브릭 콤비블라인드 시공사례 15"
+  },
+  {
+   "type": "combi",
+   "src": "cases/combi/016.jpg",
+   "alt": "루미브릭 콤비블라인드 시공사례 16"
+  },
+  {
+   "type": "combi",
+   "src": "cases/combi/017.jpg",
+   "alt": "루미브릭 콤비블라인드 시공사례 17"
+  },
+  {
+   "type": "combi",
+   "src": "cases/combi/018.jpg",
+   "alt": "루미브릭 콤비블라인드 시공사례 18"
+  },
+  {
+   "type": "combi",
+   "src": "cases/combi/019.jpg",
+   "alt": "루미브릭 콤비블라인드 시공사례 19"
+  },
+  {
+   "type": "combi",
+   "src": "cases/combi/020.jpg",
+   "alt": "루미브릭 콤비블라인드 시공사례 20"
+  },
+  {
+   "type": "combi",
+   "src": "cases/combi/021.jpg",
+   "alt": "루미브릭 콤비블라인드 시공사례 21"
+  },
+  {
+   "type": "combi",
+   "src": "cases/combi/022.jpg",
+   "alt": "루미브릭 콤비블라인드 시공사례 22"
+  },
+  {
+   "type": "combi",
+   "src": "cases/combi/023.jpg",
+   "alt": "루미브릭 콤비블라인드 시공사례 23"
+  },
+  {
+   "type": "combi",
+   "src": "cases/combi/024.jpg",
+   "alt": "루미브릭 콤비블라인드 시공사례 24"
+  },
+  {
+   "type": "combi",
+   "src": "cases/combi/025.jpg",
+   "alt": "루미브릭 콤비블라인드 시공사례 25"
+  },
+  {
+   "type": "combi",
+   "src": "cases/combi/026.jpg",
+   "alt": "루미브릭 콤비블라인드 시공사례 26"
+  },
+  {
+   "type": "combi",
+   "src": "cases/combi/027.jpg",
+   "alt": "루미브릭 콤비블라인드 시공사례 27"
+  },
+  {
+   "type": "combi",
+   "src": "cases/combi/028.jpg",
+   "alt": "루미브릭 콤비블라인드 시공사례 28"
+  },
+  {
+   "type": "combi",
+   "src": "cases/combi/029.jpg",
+   "alt": "루미브릭 콤비블라인드 시공사례 29"
+  },
+  {
+   "type": "combi",
+   "src": "cases/combi/030.jpg",
+   "alt": "루미브릭 콤비블라인드 시공사례 30"
+  },
+  {
+   "type": "combi",
+   "src": "cases/combi/031.jpg",
+   "alt": "루미브릭 콤비블라인드 시공사례 31"
+  },
+  {
+   "type": "combi",
+   "src": "cases/combi/032.jpg",
+   "alt": "루미브릭 콤비블라인드 시공사례 32"
+  },
+  {
+   "type": "roller",
+   "src": "cases/roller/001.jpg",
+   "alt": "루미브릭 롤스크린 시공사례 1"
+  },
+  {
+   "type": "roller",
+   "src": "cases/roller/002.jpg",
+   "alt": "루미브릭 롤스크린 시공사례 2"
+  },
+  {
+   "type": "roller",
+   "src": "cases/roller/003.jpg",
+   "alt": "루미브릭 롤스크린 시공사례 3"
+  },
+  {
+   "type": "roller",
+   "src": "cases/roller/004.jpg",
+   "alt": "루미브릭 롤스크린 시공사례 4"
+  },
+  {
+   "type": "roller",
+   "src": "cases/roller/005.jpg",
+   "alt": "루미브릭 롤스크린 시공사례 5"
+  },
+  {
+   "type": "roller",
+   "src": "cases/roller/006.jpg",
+   "alt": "루미브릭 롤스크린 시공사례 6"
+  },
+  {
+   "type": "roller",
+   "src": "cases/roller/007.jpg",
+   "alt": "루미브릭 롤스크린 시공사례 7"
+  },
+  {
+   "type": "roller",
+   "src": "cases/roller/008.jpg",
+   "alt": "루미브릭 롤스크린 시공사례 8"
+  },
+  {
+   "type": "roller",
+   "src": "cases/roller/009.jpg",
+   "alt": "루미브릭 롤스크린 시공사례 9"
+  },
+  {
+   "type": "roller",
+   "src": "cases/roller/010.jpg",
+   "alt": "루미브릭 롤스크린 시공사례 10"
+  },
+  {
+   "type": "roller",
+   "src": "cases/roller/011.jpg",
+   "alt": "루미브릭 롤스크린 시공사례 11"
+  },
+  {
+   "type": "roller",
+   "src": "cases/roller/012.jpg",
+   "alt": "루미브릭 롤스크린 시공사례 12"
+  },
+  {
+   "type": "roller",
+   "src": "cases/roller/013.jpg",
+   "alt": "루미브릭 롤스크린 시공사례 13"
+  },
+  {
+   "type": "wood",
+   "src": "cases/wood/001.jpg",
+   "alt": "루미브릭 우드블라인드 시공사례 1"
+  },
+  {
+   "type": "wood",
+   "src": "cases/wood/002.jpg",
+   "alt": "루미브릭 우드블라인드 시공사례 2"
+  },
+  {
+   "type": "wood",
+   "src": "cases/wood/003.jpg",
+   "alt": "루미브릭 우드블라인드 시공사례 3"
+  },
+  {
+   "type": "aluminum",
+   "src": "cases/aluminum/001.jpg",
+   "alt": "루미브릭 알루미늄블라인드 시공사례 1"
+  },
+  {
+   "type": "aluminum",
+   "src": "cases/aluminum/002.jpg",
+   "alt": "루미브릭 알루미늄블라인드 시공사례 2"
+  },
+  {
+   "type": "aluminum",
+   "src": "cases/aluminum/003.jpg",
+   "alt": "루미브릭 알루미늄블라인드 시공사례 3"
+  },
+  {
+   "type": "aluminum",
+   "src": "cases/aluminum/004.jpg",
+   "alt": "루미브릭 알루미늄블라인드 시공사례 4"
+  },
+  {
+   "type": "aluminum",
+   "src": "cases/aluminum/005.jpg",
+   "alt": "루미브릭 알루미늄블라인드 시공사례 5"
+  },
+  {
+   "type": "aluminum",
+   "src": "cases/aluminum/006.jpg",
+   "alt": "루미브릭 알루미늄블라인드 시공사례 6"
+  },
+  {
+   "type": "honeycomb",
+   "src": "cases/honeycomb/001.jpg",
+   "alt": "루미브릭 허니콤블라인드 시공사례 1"
+  }
+ ]
+}

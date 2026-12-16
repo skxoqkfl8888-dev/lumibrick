@@ -315,6 +315,18 @@
 
     /* ── GALLERY ── */
     #gallery { background: var(--white); }
+    .product-case { display:inline-block; margin-left:6px; font-size:12px; color:var(--gray); text-decoration:underline; text-underline-offset:3px; }
+    .product-card[data-case]:hover .product-case { color:var(--black); }
+    .gallery-tabs { flex-wrap:wrap; }
+    #gallery .gallery-item { cursor:zoom-in; }
+    #lightbox { position:fixed; inset:0; z-index:9999; background:rgba(0,0,0,.88); display:none; align-items:center; justify-content:center; }
+    #lightbox.open { display:flex; }
+    #lightbox img { max-width:92vw; max-height:84vh; object-fit:contain; }
+    #lightbox button { position:absolute; background:none; border:0; color:#fff; font-size:40px; cursor:pointer; padding:10px 16px; line-height:1; }
+    #lightbox .lb-close { top:12px; right:12px; font-size:28px; }
+    #lightbox .lb-prev { left:6px; top:50%; transform:translateY(-50%); }
+    #lightbox .lb-next { right:6px; top:50%; transform:translateY(-50%); }
+    #lightbox .lb-cap { position:absolute; bottom:16px; left:0; right:0; text-align:center; color:#ddd; font-size:13px; }
     .gallery-intro { display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 48px; }
     .gallery-grid {
       display: grid;
@@ -733,68 +745,76 @@
     </div>
 
     <div class="product-grid" id="productGrid">
-      <div class="product-card" data-cat="curtain">
+      <div class="product-card" data-case="sheer" onclick="openCases('sheer')" style="cursor:pointer" data-cat="curtain">
         <div class="product-img"><img src="images/products/curtain_sheer.jpg" alt="차르르커튼"></div>
         <div class="product-info">
           <div class="product-name">차르르커튼</div>
           <div class="product-sub">가볍고 부드러운 빛 투과 커튼</div>
           <span class="product-tag">거실 추천</span>
+          <span class="product-case">시공사례 보기 →</span>
         </div>
       </div>
-      <div class="product-card" data-cat="curtain">
+      <div class="product-card" data-case="sheer" onclick="openCases('sheer')" style="cursor:pointer" data-cat="curtain">
         <div class="product-img"><img src="images/products/curtain_chiffon.jpg" alt="쉬폰커튼"></div>
         <div class="product-info">
           <div class="product-name">쉬폰커튼</div>
           <div class="product-sub">우아한 반투명 소재 커튼</div>
           <span class="product-tag">거실 추천</span>
+          <span class="product-case">시공사례 보기 →</span>
         </div>
       </div>
-      <div class="product-card" data-cat="curtain">
+      <div class="product-card" data-case="blackout" onclick="openCases('blackout')" style="cursor:pointer" data-cat="curtain">
         <div class="product-img"><img src="images/products/curtain_blackout.jpg" alt="암막커튼"></div>
         <div class="product-info">
           <div class="product-name">암막커튼</div>
           <div class="product-sub">완벽한 차광으로 숙면 보장</div>
           <span class="product-tag">침실 추천</span>
+          <span class="product-case">시공사례 보기 →</span>
         </div>
       </div>
-      <div class="product-card" data-cat="curtain">
+      <div class="product-card" data-case="double" onclick="openCases('double')" style="cursor:pointer" data-cat="curtain">
         <div class="product-img"><img src="images/products/curtain_shape_memory.jpg" alt="형상기억커튼"></div>
         <div class="product-info">
           <div class="product-name">형상기억커튼</div>
           <div class="product-sub">세탁 후에도 주름 형태 유지</div>
           <span class="product-tag">관리 편리</span>
+          <span class="product-case">시공사례 보기 →</span>
         </div>
       </div>
-      <div class="product-card" data-cat="curtain">
+      <div class="product-card" data-case="double" onclick="openCases('double')" style="cursor:pointer" data-cat="curtain">
         <div class="product-img"><img src="images/products/curtain_motorized.jpg" alt="전동커튼"></div>
         <div class="product-info">
           <div class="product-name">전동커튼</div>
           <div class="product-sub">리모컨·스마트홈 연동 자동화</div>
           <span class="product-tag">프리미엄</span>
+          <span class="product-case">시공사례 보기 →</span>
         </div>
       </div>
-      <div class="product-card" data-cat="blind">
+      <div class="product-card" data-case="roller" onclick="openCases('roller')" style="cursor:pointer" data-cat="blind">
         <div class="product-img"><img src="images/products/blind_roller.jpg" alt="롤블라인드"></div>
         <div class="product-info">
           <div class="product-name">롤블라인드</div>
           <div class="product-sub">깔끔하고 실용적인 기본형</div>
           <span class="product-tag">사무공간 추천</span>
+          <span class="product-case">시공사례 보기 →</span>
         </div>
       </div>
-      <div class="product-card" data-cat="blind">
+      <div class="product-card" data-case="combi" onclick="openCases('combi')" style="cursor:pointer" data-cat="blind">
         <div class="product-img"><img src="images/products/blind_combo.jpg" alt="콤비블라인드"></div>
         <div class="product-info">
           <div class="product-name">콤비블라인드</div>
           <div class="product-sub">이중 원단으로 채광 자유 조절</div>
           <span class="product-tag">거실·침실</span>
+          <span class="product-case">시공사례 보기 →</span>
         </div>
       </div>
-      <div class="product-card" data-cat="blind">
+      <div class="product-card" data-case="wood" onclick="openCases('wood')" style="cursor:pointer" data-cat="blind">
         <div class="product-img"><img src="images/products/blind_wood.jpg" alt="우드블라인드"></div>
         <div class="product-info">
           <div class="product-name">우드블라인드</div>
           <div class="product-sub">고급스러운 천연목 소재</div>
           <span class="product-tag">프리미엄</span>
+          <span class="product-case">시공사례 보기 →</span>
         </div>
       </div>
     </div>
@@ -812,10 +832,9 @@
       <p style="font-size:14px; color:var(--gray);">실제 시공된 공간의 사진입니다</p>
     </div>
     <!-- 탭 -->
-    <div class="product-tabs" style="margin-bottom:32px">
-      <button class="tab-btn active" onclick="filterGallery('all',this)">전체</button>
-      <button class="tab-btn" onclick="filterGallery('ai',this)">스타일 컷</button>
-      <button class="tab-btn" onclick="filterGallery('field',this)">현장 시공</button>
+    <div class="product-tabs gallery-tabs" id="galleryTabs" style="margin-bottom:32px">
+      <button class="tab-btn active" data-g="all" onclick="filterGallery('all',this)">전체</button>
+      <button class="tab-btn" data-g="ai" onclick="filterGallery('ai',this)">스타일 컷</button>
     </div>
     <div class="gallery-grid" id="galleryGrid">
       <div class="gallery-item" data-gcat="ai" style="grid-column:span 2;aspect-ratio:8/5">
@@ -838,477 +857,13 @@
         <img src="images/gallery/gallery_04.jpg" alt="거실 콤비블라인드" loading="lazy">
         <div class="gallery-overlay"><span class="gallery-overlay-text">거실 콤비블라인드</span></div>
       </div>
-      <div class="gallery-item" data-gcat="field">
-        <img src="images/gallery/field/field_001.jpg" alt="현장 #1" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item" data-gcat="field">
-        <img src="images/gallery/field/field_002.jpg" alt="현장 #2" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item" data-gcat="field">
-        <img src="images/gallery/field/field_003.jpg" alt="현장 #3" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item" data-gcat="field">
-        <img src="images/gallery/field/field_004.jpg" alt="현장 #4" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item" data-gcat="field">
-        <img src="images/gallery/field/field_005.jpg" alt="현장 #5" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item" data-gcat="field">
-        <img src="images/gallery/field/field_006.jpg" alt="현장 #6" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_007.jpg" alt="현장 #7" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_008.jpg" alt="현장 #8" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_009.jpg" alt="현장 #9" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_010.jpg" alt="현장 #10" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_011.jpg" alt="현장 #11" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_012.jpg" alt="현장 #12" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_013.jpg" alt="현장 #13" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_014.jpg" alt="현장 #14" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_015.jpg" alt="현장 #15" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_016.jpg" alt="현장 #16" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_017.jpg" alt="현장 #17" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_018.jpg" alt="현장 #18" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_019.jpg" alt="현장 #19" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_020.jpg" alt="현장 #20" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_021.jpg" alt="현장 #21" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_022.jpg" alt="현장 #22" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_023.jpg" alt="현장 #23" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_024.jpg" alt="현장 #24" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_025.jpg" alt="현장 #25" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_026.jpg" alt="현장 #26" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_027.jpg" alt="현장 #27" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_028.jpg" alt="현장 #28" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_029.jpg" alt="현장 #29" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_030.jpg" alt="현장 #30" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_031.jpg" alt="현장 #31" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_032.jpg" alt="현장 #32" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_033.jpg" alt="현장 #33" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_034.jpg" alt="현장 #34" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_035.jpg" alt="현장 #35" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_036.jpg" alt="현장 #36" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_037.jpg" alt="현장 #37" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_038.jpg" alt="현장 #38" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_039.jpg" alt="현장 #39" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_040.jpg" alt="현장 #40" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_041.jpg" alt="현장 #41" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_042.jpg" alt="현장 #42" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_043.jpg" alt="현장 #43" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_044.jpg" alt="현장 #44" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_045.jpg" alt="현장 #45" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_046.jpg" alt="현장 #46" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_047.jpg" alt="현장 #47" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_048.jpg" alt="현장 #48" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_049.jpg" alt="현장 #49" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_050.jpg" alt="현장 #50" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_051.jpg" alt="현장 #51" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_052.jpg" alt="현장 #52" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_053.jpg" alt="현장 #53" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_054.jpg" alt="현장 #54" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_055.jpg" alt="현장 #55" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_056.jpg" alt="현장 #56" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_057.jpg" alt="현장 #57" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_058.jpg" alt="현장 #58" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_059.jpg" alt="현장 #59" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_060.jpg" alt="현장 #60" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_061.jpg" alt="현장 #61" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_062.jpg" alt="현장 #62" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_063.jpg" alt="현장 #63" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_064.jpg" alt="현장 #64" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_065.jpg" alt="현장 #65" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_066.jpg" alt="현장 #66" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_067.jpg" alt="현장 #67" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_068.jpg" alt="현장 #68" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_069.jpg" alt="현장 #69" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_070.jpg" alt="현장 #70" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_071.jpg" alt="현장 #71" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_072.jpg" alt="현장 #72" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_073.jpg" alt="현장 #73" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_074.jpg" alt="현장 #74" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_075.jpg" alt="현장 #75" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_076.jpg" alt="현장 #76" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_077.jpg" alt="현장 #77" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_078.jpg" alt="현장 #78" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_079.jpg" alt="현장 #79" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_080.jpg" alt="현장 #80" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_081.jpg" alt="현장 #81" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_082.jpg" alt="현장 #82" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_083.jpg" alt="현장 #83" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_084.jpg" alt="현장 #84" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_085.jpg" alt="현장 #85" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_086.jpg" alt="현장 #86" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_087.jpg" alt="현장 #87" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_088.jpg" alt="현장 #88" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_089.jpg" alt="현장 #89" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_090.jpg" alt="현장 #90" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_091.jpg" alt="현장 #91" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_092.jpg" alt="현장 #92" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_093.jpg" alt="현장 #93" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_094.jpg" alt="현장 #94" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_095.jpg" alt="현장 #95" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_096.jpg" alt="현장 #96" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_097.jpg" alt="현장 #97" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_098.jpg" alt="현장 #98" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_099.jpg" alt="현장 #99" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_100.jpg" alt="현장 #100" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_101.jpg" alt="현장 #101" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_102.jpg" alt="현장 #102" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_103.jpg" alt="현장 #103" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_104.jpg" alt="현장 #104" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_105.jpg" alt="현장 #105" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_106.jpg" alt="현장 #106" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_107.jpg" alt="현장 #107" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_108.jpg" alt="현장 #108" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_109.jpg" alt="현장 #109" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_110.jpg" alt="현장 #110" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_111.jpg" alt="현장 #111" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_112.jpg" alt="현장 #112" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_113.jpg" alt="현장 #113" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_114.jpg" alt="현장 #114" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_115.jpg" alt="현장 #115" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
-      <div class="gallery-item gallery-hidden" data-gcat="field" style="display:none">
-        <img src="images/gallery/field/field_116.jpg" alt="현장 #116" loading="lazy">
-        <div class="gallery-overlay"><span class="gallery-overlay-text"></span></div>
-      </div>
       <div style="grid-column:1/-1;text-align:center;padding:20px 0;" id="galleryBtnWrap">
         <button id="galleryMoreBtn" onclick="toggleGallery()" style="
           background:var(--black);color:var(--white);
           padding:16px 48px;font-size:15px;font-weight:600;
           border:none;cursor:pointer;letter-spacing:.5px;
           font-family:'Noto Sans KR',sans-serif;transition:background .2s;
-        ">시공사례 더보기 (110장)</button>
+        ">시공사례 더보기</button>
       </div>
     </div>
   </div>
@@ -1568,37 +1123,67 @@
     });
   }
 
-  // Gallery filter
+  // ===== 시공사례: cases/gallery.json 을 읽어 종류별로 보여줌 (2026-12-16) =====
+  // 주소에 ?case=combi 또는 #case-combi 가 있으면 그 종류로 바로 엶. 견적기에서도 이 주소로 연결함
+  const GAL = { data: null, cat: 'all', expanded: false, PAGE: 12 };
+  async function loadCases(){
+    try {
+      const r = await fetch('cases/gallery.json', { cache: 'no-cache' }); GAL.data = await r.json();
+      const tabs = document.getElementById('galleryTabs');
+      const ai = tabs.querySelector('[data-g="ai"]');
+      GAL.data.types.forEach((t) => {
+        const n = GAL.data.photos.filter((p) => p.type === t.slug).length; if (!n) return;
+        const b = document.createElement('button'); b.className = 'tab-btn'; b.dataset.g = t.slug;
+        b.textContent = t.name; b.onclick = () => filterGallery(t.slug, b); tabs.insertBefore(b, ai);
+      });
+      const grid = document.getElementById('galleryGrid'), wrap = document.getElementById('galleryBtnWrap');
+      GAL.data.photos.forEach((p, i) => {
+        const t = GAL.data.types.find((x) => x.slug === p.type) || { name: '' };
+        const d = document.createElement('div'); d.className = 'gallery-item'; d.dataset.gcat = p.type;
+        d.innerHTML = `<img src="${p.src}" alt="${p.alt}" loading="lazy"><div class="gallery-overlay"><span class="gallery-overlay-text">${t.name}</span></div>`;
+        grid.insertBefore(d, wrap);
+      });
+      grid.addEventListener('click', (e) => { const it = e.target.closest('.gallery-item'); if (it) openLightbox(it); });
+      const want = new URLSearchParams(location.search).get('case') || (location.hash.match(/^#case-([a-z]+)/) || [])[1];
+      if (want && GAL.data.types.some((t) => t.slug === want)) openCases(want, true);
+      else filterGallery('all', tabs.querySelector('[data-g="all"]'));
+    } catch (e) { console.warn('시공사례를 불러오지 못했습니다', e); }
+  }
   function filterGallery(cat, btn) {
-    btn.closest('.product-tabs').querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
-    btn.classList.add('active');
-    document.querySelectorAll('#galleryGrid .gallery-item').forEach((item, i) => {
-      const show = cat === 'all' || item.dataset.gcat === cat;
-      item.style.display = show ? '' : 'none';
-      // 첫 번째 보이는 아이템을 크게
-      if (show && item.style.gridColumn !== undefined) item.style.gridColumn = '';
-    });
-    // 첫 번째 표시 아이템에 span 적용
-    const visible = [...document.querySelectorAll('#galleryGrid .gallery-item')].filter(el => el.style.display !== 'none');
-    visible.forEach((el, i) => {
-      el.style.gridColumn = i === 0 ? 'span 2' : '';
-      el.style.aspectRatio = i === 0 ? '8/5' : '4/3';
-    });
+    GAL.cat = cat; GAL.expanded = false;
+    document.querySelectorAll('#galleryTabs .tab-btn').forEach((b) => b.classList.toggle('active', b === btn));
+    drawGallery();
   }
-
-  // Gallery 더보기/접기
-  let galleryExpanded = false;
+  function drawGallery(){
+    const items = [...document.querySelectorAll('#galleryGrid .gallery-item')];
+    const match = items.filter((el) => GAL.cat === 'all' || el.dataset.gcat === GAL.cat);
+    items.forEach((el) => el.style.display = 'none');
+    match.forEach((el, i) => {
+      if (GAL.expanded || i < GAL.PAGE) el.style.display = '';
+      el.style.gridColumn = i === 0 ? 'span 2' : ''; el.style.aspectRatio = i === 0 ? '8/5' : '4/3';
+    });
+    const btn = document.getElementById('galleryMoreBtn'), more = match.length - GAL.PAGE;
+    document.getElementById('galleryBtnWrap').style.display = more > 0 ? '' : 'none';
+    if (btn) btn.textContent = GAL.expanded ? '접기' : `시공사례 더보기 (${more}장)`;
+  }
   function toggleGallery() {
-    galleryExpanded = !galleryExpanded;
-    const btn = document.getElementById('galleryMoreBtn');
-    document.querySelectorAll('.gallery-hidden').forEach(el => {
-      el.style.display = galleryExpanded ? '' : 'none';
-    });
-    btn.textContent = galleryExpanded ? '접기' : '시공사례 더보기 (110장)';
-    if (!galleryExpanded) {
-      document.getElementById('gallery').scrollIntoView({ behavior: 'smooth' });
-    }
+    GAL.expanded = !GAL.expanded; drawGallery();
+    if (!GAL.expanded) document.getElementById('gallery').scrollIntoView({ behavior: 'smooth' });
   }
+  function openCases(slug, instant){
+    const b = document.querySelector(`#galleryTabs [data-g="${slug}"]`); if (b) filterGallery(slug, b);
+    document.getElementById('gallery').scrollIntoView({ behavior: instant ? 'auto' : 'smooth' });
+  }
+  // 사진 크게 보기 (좌우 넘기기)
+  function openLightbox(it){
+    const list = [...document.querySelectorAll('#galleryGrid .gallery-item')].filter((el) => GAL.cat === 'all' || el.dataset.gcat === GAL.cat);
+    let k = list.indexOf(it); const lb = document.getElementById('lightbox'), img = lb.querySelector('img'), cap = lb.querySelector('.lb-cap');
+    const show = () => { const im = list[k].querySelector('img'); img.src = im.src; cap.textContent = `${im.alt}  (${k + 1}/${list.length})`; };
+    lb.onclick = (e) => { if (e.target.closest('.lb-prev')) { k = (k - 1 + list.length) % list.length; show(); } else if (e.target.closest('.lb-next')) { k = (k + 1) % list.length; show(); } else if (e.target === lb || e.target.closest('.lb-close')) lb.classList.remove('open'); };
+    document.onkeydown = (e) => { if (!lb.classList.contains('open')) return; if (e.key === 'Escape') lb.classList.remove('open'); if (e.key === 'ArrowLeft') { k = (k - 1 + list.length) % list.length; show(); } if (e.key === 'ArrowRight') { k = (k + 1) % list.length; show(); } };
+    show(); lb.classList.add('open');
+  }
+  loadCases();
 
   function toggleDirectInput(sel) {
     const direct = document.getElementById('directInput');
@@ -1649,5 +1234,6 @@
     observer.observe(el);
   });
 </script>
+<div id="lightbox" aria-hidden="true"><button class="lb-close" aria-label="닫기">✕</button><button class="lb-prev" aria-label="이전">‹</button><img alt=""><button class="lb-next" aria-label="다음">›</button><div class="lb-cap"></div></div>
 </body>
 </html>
