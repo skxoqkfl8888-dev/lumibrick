@@ -1213,7 +1213,7 @@
   loadCases();
   // 견적기에서 넘어오면(?back=견적서 주소) 위쪽에 '견적서로 돌아가기' 버튼. 견적기 주소만 받음
   (function(){
-    const ok = (u) => { try { const x = new URL(u); return (x.protocol === 'https:' && /(^|\.)curtain-quote\.pages\.dev$/.test(x.hostname)) || /^(127\.0\.0\.1|localhost)$/.test(x.hostname); } catch (e) { return false; } };
+    const ok = (u) => { try { const x = new URL(u); return (x.protocol === 'https:' && /(^|\.)curtain-quote\.pages\.dev$/.test(x.hostname)) || ((x.protocol === 'http:' || x.protocol === 'https:') && /^(127\.0\.0\.1|localhost)$/.test(x.hostname)); } catch (e) { return false; } };
     let back = new URLSearchParams(location.search).get('back');
     if (back && ok(back)) sessionStorage.setItem('lbBack', back); else back = sessionStorage.getItem('lbBack');
     if (!back || !ok(back)) return;
