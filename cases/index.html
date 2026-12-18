@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>시공사례 | 루미브릭 커튼·블라인드</title>
+  <meta name="description" content="루미브릭이 직접 시공한 커튼·블라인드 사진을 분위기(화사한·내추럴·모던·아늑한·차분한)와 제품 종류별로 모아 봅니다." />
+  <link rel="canonical" href="https://lumibrick.kro.kr/cases/" />
+  <link rel="icon" type="image/png" href="/images/logo_icon.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="루미브릭" />
+  <meta property="og:title" content="루미브릭 시공사례 | 분위기별 커튼·블라인드" />
+  <meta property="og:description" content="직접 시공한 커튼·블라인드 사진을 분위기와 종류별로 골라 보세요." />
+  <meta property="og:url" content="https://lumibrick.kro.kr/cases/" />
+  <meta property="og:image" content="https://lumibrick.kro.kr/images/hero.jpg" />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root { --black:#111; --dark:#1e1e1e; --gray:#6b6b6b; --light-gray:#f5f5f3; --border:#e0e0e0; --white:#fff; --accent:#b5975a; }
+    html, body { overflow-x:clip; }
+    body { font-family:'Noto Sans KR', sans-serif; color:var(--dark); background:var(--white); line-height:1.6; }
+    button { font-family:inherit; cursor:pointer; }
+    [hidden] { display:none !important; }
+
+    /* 위 메뉴 줄 */
+    nav { position:sticky; top:0; z-index:50; display:flex; align-items:center; gap:12px; height:64px; padding:0 32px; background:rgba(255,255,255,.96); backdrop-filter:blur(8px); border-bottom:1px solid var(--border); }
+    .logo { font-family:'Montserrat', sans-serif; font-weight:700; font-size:20px; letter-spacing:2px; color:var(--black); text-decoration:none; }
+    .logo span { color:var(--accent); }
+    .nav-sp { flex:1; }
+    .nav-back { padding:8px 14px; border-radius:999px; background:var(--accent); color:#fff; font-size:13px; font-weight:700; text-decoration:none; white-space:nowrap; }
+    .nav-home { font-size:13px; color:var(--dark); text-decoration:none; white-space:nowrap; }
+    .nav-cta { background:var(--black); color:#fff; padding:9px 18px; font-size:13px; font-weight:500; text-decoration:none; white-space:nowrap; }
+
+    .wrap { max-width:1200px; margin:0 auto; padding:36px 32px 80px; }
+    .label { font-family:'Montserrat', sans-serif; font-size:12px; letter-spacing:3px; color:var(--accent); font-weight:600; }
+    h1 { font-size:34px; font-weight:700; letter-spacing:-.5px; margin:4px 0 6px; }
+    .lead { color:var(--gray); font-size:15px; }
+
+    /* 분위기 카드 */
+    .moods { display:grid; grid-template-columns:repeat(6, minmax(0, 1fr)); gap:12px; margin:28px 0 22px; }
+    .mood { position:relative; border:0; padding:0; background:var(--light-gray); text-align:left; border-radius:12px; overflow:hidden; outline:2px solid transparent; outline-offset:2px; transition:outline-color .15s; }
+    .mood .ph { aspect-ratio:4/5; overflow:hidden; background:#ddd; }
+    .mood img { width:100%; height:100%; object-fit:cover; display:block; transition:transform .4s; }
+    .mood:hover img { transform:scale(1.05); }
+    .mood .tx { position:absolute; left:0; right:0; bottom:0; padding:28px 12px 10px; background:linear-gradient(transparent, rgba(0,0,0,.62)); color:#fff; }
+    .mood b { display:block; font-size:16px; font-weight:700; }
+    .mood small { font-size:12px; opacity:.9; }
+    .mood .n { position:absolute; top:8px; right:8px; background:rgba(255,255,255,.9); color:var(--dark); font-size:11.5px; font-weight:700; padding:2px 8px; border-radius:999px; }
+    .mood.on { outline-color:var(--accent); }
+    .mood.on .tx { background:linear-gradient(transparent, rgba(120,90,40,.85)); }
+    .mood.all .ph { display:grid; grid-template-columns:1fr 1fr; grid-template-rows:1fr 1fr; gap:2px; }
+    .mood.all .ph img { transform:none; }
+
+    /* 종류·주름 */
+    .filters { display:grid; gap:10px; padding:16px 0; border-top:1px solid var(--border); border-bottom:1px solid var(--border); }
+    .frow { display:flex; align-items:center; gap:8px; flex-wrap:wrap; }
+    .frow > span:first-child { font-size:13px; color:var(--gray); width:58px; flex-shrink:0; font-weight:500; }
+    .chip { border:1px solid var(--border); background:#fff; padding:6px 14px; border-radius:999px; font-size:13.5px; color:var(--dark); }
+    .chip:hover { border-color:var(--accent); }
+    .chip.on { background:var(--black); border-color:var(--black); color:#fff; }
+    .chip i { font-style:normal; color:var(--gray); font-size:12px; margin-left:3px; }
+    .chip.on i { color:#ccc; }
+    .chip.zero { opacity:.45; }
+    .sep { width:1px; height:18px; background:var(--border); margin:0 4px; }
+
+    .bar { display:flex; justify-content:space-between; align-items:center; gap:10px; margin:18px 0 12px; font-size:14px; color:var(--gray); }
+    .bar b { color:var(--dark); }
+    .reset { border:0; background:none; white-space:nowrap; color:var(--accent); font-size:13px; text-decoration:underline; }
+
+    /* 사진 목록 */
+    .grid { display:grid; grid-template-columns:repeat(4, minmax(0, 1fr)); gap:10px; }
+    .item { position:relative; aspect-ratio:4/3; overflow:hidden; border:0; padding:0; background:var(--light-gray); border-radius:6px; cursor:zoom-in; }
+    .item img { width:100%; height:100%; object-fit:cover; display:block; transition:transform .4s; }
+    .item:hover img { transform:scale(1.04); }
+    .item .cap { position:absolute; left:8px; bottom:8px; background:rgba(0,0,0,.55); color:#fff; font-size:11.5px; padding:2px 8px; border-radius:999px; }
+    .ref-badge { position:absolute; top:8px; left:8px; background:rgba(0,0,0,.55); color:#fff; font-size:11px; padding:2px 8px; border-radius:999px; }
+    .empty { grid-column:1/-1; text-align:center; color:var(--gray); padding:60px 0; }
+    .more { display:block; margin:24px auto 0; background:var(--black); color:#fff; border:0; padding:14px 44px; font-size:14px; font-weight:500; }
+
+    .cta { margin-top:56px; background:var(--light-gray); padding:32px; text-align:center; border-radius:12px; }
+    .cta p { color:var(--gray); margin:6px 0 16px; font-size:14px; }
+    .cta a { display:inline-block; background:var(--accent); color:#fff; padding:13px 32px; text-decoration:none; font-weight:700; }
+
+    /* 크게 보기 */
+    #lb { position:fixed; inset:0; z-index:200; background:rgba(0,0,0,.92); display:none; align-items:center; justify-content:center; }
+    #lb.open { display:flex; }
+    #lb img { max-width:92vw; max-height:84vh; object-fit:contain; }
+    #lb button { position:absolute; background:none; border:0; color:#fff; font-size:40px; padding:10px 16px; }
+    #lb .x { top:8px; right:8px; font-size:28px; }
+    #lb .pv { left:4px; top:50%; transform:translateY(-50%); }
+    #lb .nx { right:4px; top:50%; transform:translateY(-50%); }
+    #lb .lc { position:absolute; bottom:16px; left:0; right:0; text-align:center; color:#ddd; font-size:13px; }
+
+    @media (max-width:900px){
+      .moods { grid-template-columns:repeat(3, minmax(0, 1fr)); }
+      .grid { grid-template-columns:repeat(3, minmax(0, 1fr)); }
+    }
+    @media (max-width:600px){
+      nav { padding:0 14px; height:56px; gap:8px; }
+      .logo { font-size:17px; }
+      .nav-home { display:none; }
+      .nav-cta { padding:8px 12px; }
+      .wrap { padding:22px 14px 60px; }
+      h1 { font-size:26px; }
+      .moods { display:flex; overflow-x:auto; gap:10px; margin:20px -14px 16px; padding:2px 14px 6px; scroll-snap-type:x mandatory; }
+      .mood { flex:0 0 38%; scroll-snap-align:start; }
+      .frow { flex-wrap:nowrap; overflow-x:auto; margin-right:-14px; padding-right:14px; }
+      .frow > span:first-child { width:auto; }
+      .chip { white-space:nowrap; }
+      .grid { grid-template-columns:repeat(2, minmax(0, 1fr)); gap:6px; }
+    }
+  </style>
+</head>
+<body>
+<nav>
+  <a class="logo" href="/">LUMI<span>BRICK</span></a>
+  <span class="nav-sp"></span>
+  <a id="backToQuote" class="nav-back" href="#" hidden>← 견적서로 돌아가기</a>
+  <a class="nav-home" href="/">홈으로</a>
+  <a class="nav-cta" href="/#contact">무료 상담</a>
+</nav>
+
+<main class="wrap">
+  <p class="label">GALLERY</p>
+  <h1>시공사례</h1>
+  <p class="lead">루미브릭이 직접 시공한 현장 사진입니다. 원하는 분위기를 먼저 고르고, 제품 종류로 좁혀 보세요.</p>
+
+  <div class="moods" id="moods"></div>
+
+  <div class="filters">
+    <div class="frow" id="typeRow"><span>제품</span></div>
+    <div class="frow" id="pleatRow" hidden><span>주름</span></div>
+  </div>
+
+  <div class="bar"><span id="count"></span><button class="reset" id="reset" hidden>다시 고르기</button></div>
+  <div class="grid" id="grid"></div>
+  <button class="more" id="more" hidden></button>
+
+  <div class="cta">
+    <b style="font-size:18px">마음에 드는 분위기를 찾으셨나요?</b>
+    <p>사진을 보여 주시면 같은 느낌으로 무료 실측·견적을 해 드립니다.</p>
+    <a href="/#contact">무료 상담 신청</a>
+  </div>
+</main>
+
+<div id="lb" aria-hidden="true"><button class="x" aria-label="닫기">✕</button><button class="pv" aria-label="이전">‹</button><img alt=""><button class="nx" aria-label="다음">›</button><div class="lc"></div></div>
+
+<script>
+(function(){
+  // 사진 목록: /cases/gallery.json (홈페이지 시공사례와 같은 파일). 사진마다 type(종류)·mood(분위기)·pleat(주름)
+  // 주소로 바로 열기: /cases/?mood=natural&type=double&pleat=butterfly  (견적기에서는 &back=견적서 주소)
+  const PAGE = 24;
+  const COVER = { bright:'cases/sheer/016.jpg', natural:'cases/double/034.jpg', modern:'cases/double/024.jpg', cozy:'cases/combi/019.jpg', calm:'cases/double/017.jpg' };
+  const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const okSrc = (s) => typeof s === 'string' && /^cases\/[\w\-./]+$/.test(s) && !s.includes('..');
+  const $ = (id) => document.getElementById(id);
+  let D = null, st = { mood:'', type:'', pleat:'' }, shown = PAGE;
+
+  const q = new URLSearchParams(location.search);
+  st.mood = q.get('mood') || ''; st.type = q.get('type') || q.get('case') || ''; st.pleat = q.get('pleat') || '';
+  if (q.get('group') === 'curtain' || q.get('group') === 'blind') st.type = 'g:' + q.get('group');
+
+  fetch('gallery.json', { cache:'no-cache' }).then((r) => r.json()).then((d) => {
+    // 직접 시공한 사진을 먼저, 참고 이미지는 뒤로
+    d.photos = (d.photos || []).filter((p) => p && okSrc(p.src)).sort((a, b) => (a.ref ? 1 : 0) - (b.ref ? 1 : 0));
+    D = d;
+    if (!D.moods.some((m) => m.slug === st.mood)) st.mood = '';
+    if (st.type && !st.type.startsWith('g:') && !D.types.some((t) => t.slug === st.type)) st.type = '';
+    if (!(D.pleats || []).some((p) => p.slug === st.pleat)) st.pleat = '';
+    draw();
+  }).catch(() => { $('grid').innerHTML = '<div class="empty">사진을 불러오지 못했습니다. 잠시 뒤 다시 열어 주세요.</div>'; });
+
+  const typeOf = (slug) => D.types.find((t) => t.slug === slug) || { group:'' };
+  function match(p, skip){
+    if (skip !== 'mood' && st.mood && p.mood !== st.mood) return false;
+    if (skip !== 'type' && st.type){
+      if (st.type.startsWith('g:')) { if (typeOf(p.type).group !== st.type.slice(2)) return false; }
+      else if (p.type !== st.type) return false;
+    }
+    if (skip !== 'pleat' && st.pleat && p.pleat !== st.pleat) return false;
+    return true;
+  }
+  const isCurtainSel = () => st.type === 'g:curtain' || (st.type && typeOf(st.type).group === 'curtain');
+
+  function draw(){
+    // 분위기 카드 (숫자는 지금 고른 제품 안에서 몇 장인지)
+    const allN = D.photos.filter((p) => match(p, 'mood')).length;
+    const four = ['bright', 'natural', 'cozy', 'calm'].map((m) => COVER[m]);
+    $('moods').innerHTML =
+      `<button class="mood all ${st.mood ? '' : 'on'}" data-m=""><div class="ph">${four.map((s) => `<img src="/${esc(s)}" alt="" loading="lazy">`).join('')}</div><span class="n">${allN}</span><div class="tx"><b>전체</b><small>모든 분위기</small></div></button>` +
+      D.moods.map((m) => {
+        const n = D.photos.filter((p) => p.mood === m.slug && match(p, 'mood')).length;
+        return `<button class="mood ${st.mood === m.slug ? 'on' : ''}" data-m="${esc(m.slug)}"><div class="ph"><img src="/${esc(COVER[m.slug] || '')}" alt="${esc(m.name)} 분위기 커튼" loading="lazy"></div><span class="n">${n}</span><div class="tx"><b>${esc(m.name)}</b><small>${esc(m.desc)}</small></div></button>`;
+      }).join('');
+    $('moods').querySelectorAll('.mood').forEach((b) => b.onclick = () => { st.mood = b.dataset.m; shown = PAGE; draw(); });
+
+    // 제품 종류: 전체 | 커튼 전체 · 암막 … | 블라인드 전체 · 콤비 …
+    const cnt = (fn) => D.photos.filter((p) => match(p, 'type') && fn(p)).length;
+    const chip = (v, label, n) => `<button class="chip ${st.type === v ? 'on' : ''}${n ? '' : ' zero'}" data-t="${esc(v)}">${esc(label)}<i>${n}</i></button>`;
+    let h = '<span>제품</span>' + chip('', '전체', cnt(() => true));
+    for (const g of [['curtain', '커튼'], ['blind', '블라인드']]){
+      const types = D.types.filter((t) => t.group === g[0] && D.photos.some((p) => p.type === t.slug));
+      h += '<span class="sep"></span>' + chip('g:' + g[0], g[1] + ' 전체', cnt((p) => typeOf(p.type).group === g[0]));
+      h += types.map((t) => chip(t.slug, t.name, cnt((p) => p.type === t.slug))).join('');
+    }
+    $('typeRow').innerHTML = h;
+    $('typeRow').querySelectorAll('.chip').forEach((b) => b.onclick = () => { st.type = b.dataset.t; if (!isCurtainSel()) st.pleat = ''; shown = PAGE; draw(); });
+
+    // 주름: 커튼을 골랐을 때만, 주름 정보가 있는 사진이 있을 때만
+    const pl = (D.pleats || []).filter((x) => D.photos.some((p) => p.pleat === x.slug && match(p, 'pleat')));
+    $('pleatRow').hidden = !(isCurtainSel() && pl.length);
+    $('pleatRow').innerHTML = '<span>주름</span>' + [{ slug:'', name:'전체' }, ...pl].map((x) => `<button class="chip ${st.pleat === x.slug ? 'on' : ''}" data-p="${esc(x.slug)}" title="${esc(x.desc || '')}">${esc(x.name)}</button>`).join('');
+    $('pleatRow').querySelectorAll('.chip').forEach((b) => b.onclick = () => { st.pleat = b.dataset.p; shown = PAGE; draw(); });
+
+    // 사진
+    const list = D.photos.filter((p) => match(p));
+    const own = list.filter((p) => !p.ref).length;
+    $('count').innerHTML = `<b>${list.length}장</b>` + (list.length - own ? ` (직접 시공 ${own}장 · 참고 이미지 ${list.length - own}장)` : '');
+    $('reset').hidden = !(st.mood || st.type || st.pleat);
+    $('grid').innerHTML = list.length ? list.slice(0, shown).map((p, i) =>
+      `<button class="item" data-i="${i}"><img src="/${esc(p.src)}" alt="${esc(p.alt)}" loading="lazy">${p.ref ? '<span class="ref-badge">참고 이미지</span>' : ''}<span class="cap">${esc(typeOf(p.type).name || '')}</span></button>`).join('')
+      : '<div class="empty">이 조건에 맞는 사진이 아직 없습니다. 다른 분위기나 제품을 골라 보세요.</div>';
+    $('grid').querySelectorAll('.item').forEach((b) => b.onclick = () => openLb(list, +b.dataset.i));
+    $('more').hidden = list.length <= shown;
+    $('more').textContent = `더 보기 (${list.length - shown}장 남음)`;
+
+    // 주소에 지금 고른 값 남기기 (그대로 보내면 같은 화면)
+    const u = new URLSearchParams(location.search);
+    ['mood', 'type', 'pleat', 'case', 'group'].forEach((k) => u.delete(k));
+    if (st.mood) u.set('mood', st.mood);
+    if (st.type.startsWith('g:')) u.set('group', st.type.slice(2)); else if (st.type) u.set('type', st.type);
+    if (st.pleat) u.set('pleat', st.pleat);
+    history.replaceState(null, '', location.pathname + (u.toString() ? '?' + u : ''));
+  }
+  $('more').onclick = () => { shown += PAGE; draw(); };
+  $('reset').onclick = () => { st = { mood:'', type:'', pleat:'' }; shown = PAGE; draw(); };
+
+  // 크게 보기 (좌우 넘기기·키보드)
+  const lb = $('lb'), lbImg = lb.querySelector('img'), lbCap = lb.querySelector('.lc');
+  let L = [], k = 0;
+  function show(){ const p = L[k]; lbImg.src = '/' + p.src; lbCap.textContent = `${p.alt}  (${k + 1}/${L.length})` + (p.ref && p.credit ? `  ·  사진: ${p.credit}` : ''); }
+  function openLb(list, i){ L = list; k = i; show(); lb.classList.add('open'); }
+  lb.onclick = (e) => {
+    if (e.target.closest('.pv')) { k = (k - 1 + L.length) % L.length; show(); }
+    else if (e.target.closest('.nx')) { k = (k + 1) % L.length; show(); }
+    else if (e.target === lb || e.target.closest('.x')) lb.classList.remove('open');
+  };
+  document.addEventListener('keydown', (e) => {
+    if (!lb.classList.contains('open')) return;
+    if (e.key === 'Escape') lb.classList.remove('open');
+    if (e.key === 'ArrowLeft') { k = (k - 1 + L.length) % L.length; show(); }
+    if (e.key === 'ArrowRight') { k = (k + 1) % L.length; show(); }
+  });
+
+  // 견적기에서 넘어오면(?back=견적서 주소) '견적서로 돌아가기'. 견적기 주소만 받음 (메인 화면과 같은 규칙)
+  const ok = (u) => { try { const x = new URL(u); return (x.protocol === 'https:' && /(^|\.)curtain-quote\.pages\.dev$/.test(x.hostname)) || ((x.protocol === 'http:' || x.protocol === 'https:') && /^(127\.0\.0\.1|localhost)$/.test(x.hostname)); } catch (e) { return false; } };
+  let back = q.get('back');
+  if (back && ok(back)) sessionStorage.setItem('lbBack', back); else back = sessionStorage.getItem('lbBack');
+  if (back && ok(back)){
+    const a = $('backToQuote'); a.href = back; a.hidden = false;
+    a.onclick = (e) => { if (history.length <= 2) { e.preventDefault(); window.close(); setTimeout(() => { location.href = back; }, 300); } };
+  }
+})();
+</script>
+</body>
+</html>
